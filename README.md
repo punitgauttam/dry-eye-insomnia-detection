@@ -1,158 +1,239 @@
-# Dry Eye AI — clinical ML baselines + cited-evidence RAG (research prototype)
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="Dry Eye and Insomnia Detection banner" width="100%">
+</p>
 
-An end-to-end research prototype on a public 99-participant dry-eye dataset. It covers reproducible data download and EDA, a participant-level image-to-label mapping audit, and cross-validated clinical, image-feature and ResNet-18 baselines. The baselines include a **label-leakage analysis**: the dataset's DED label is defined from symptom scores and tear-film tests, so models that use them partly re-derive the label. The project also includes a small **retrieval-augmented evidence assistant** over NEI and MedlinePlus pages. It compares three chunking strategies and BM25, LSA and hybrid RRF retrieval, evaluates them with Recall@5, MRR and nDCG, and cites sources or abstains. A Streamlit app ties these together. Every number below was produced by the scripts in this repo (see [`reports/`](reports/)). **This is not a diagnostic tool.**
+# Dry Eye and Insomnia Detection
 
-![Measurements tab: eight clinical inputs and the exploratory model output](docs/screenshots/02_measurements_tab.png)
+[![Python 3.11](https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+
+An end-to-end research prototype on a public 99-participant dry-eye dataset. It downloads and audits the data, then maps all 396 clinical images to participants and labels. It benchmarks tabular, image-embedding, CNN and fused models under **nested, participant-grouped cross-validation**, with a **label-leakage analysis**: the dataset's label is defined from symptom scores and tear-film tests, so models that use those variables partly re-derive the label. A small **retrieval-augmented evidence assistant** answers dry-eye questions from NEI and MedlinePlus pages and cites its sources or abstains. A Streamlit app ties these together. Every number below was produced by the scripts in this repo (see [`reports/`](reports/)). The dry-eye part is implemented; insomnia detection is planned and not yet built (see [Limitations and next steps](#limitations-and-next-steps)). **This is a research prototype, not a diagnostic tool.**
+
+## Results at a glance
+
+n = 99 participants (63 DED / 36 control). All values are ROC-AUC, truncated to 3 decimals and never rounded up.
+
+| Setting | Leakage status | Result |
+|---|---|---:|
+| **Nested CV, best non-leaky tabular model** (inner loop chooses among 38 configurations) | excludes every label-defining variable | **0.660 ± 0.124** |
+| Fixed baseline: logistic regression on the 11 non-criteria variables, same 25 outer folds | excludes every label-defining variable | 0.695 ± 0.105 |
+| Nested CV, best image model (inner loop chooses among 54 configurations) | image-only | 0.545 ± 0.122 |
+| Nested CV, tabular + image late fusion (average / stacked) | non-leaky | 0.592 ± 0.110 / 0.581 ± 0.112 |
+| Earlier single 5-fold CV: all 19 clinical + symptom variables, random forest | **leaky**: includes the label criteria | 0.909 (pooled out-of-fold) |
+
+Nested values are mean ± SD over 25 outer folds (5 repeats × 5 participant-grouped folds).
+
+- **Nothing beat the simple baseline beyond noise.** The nested tabular model scores −0.0346 versus the baseline (95% CI −0.124 to 0.054, corrected paired t-test p = 0.433).
+- **The leaky models are not evidence of a useful predictor.** Their 0.82–0.91 scores largely reflect how the label was defined.
+- **Image models stayed near chance.** That covers frozen DINOv2, CLIP and EfficientNet embeddings as well as a fine-tuned ResNet-18.
+
+## Demo
+
+<p align="center">
+  <img src="docs/assets/app_demo.gif" alt="Streamlit app demo: clinical measurements, cited evidence chat, abstention and summary" width="85%">
+</p>
+
+| Clinical measurements | Evidence chat (cited answer and abstention) | Summary |
+|---|---|---|
+| ![Measurements tab](docs/screenshots/02_measurements_tab.png) | ![Evidence chat](docs/screenshots/04_evidence_chat_abstain.png) | ![Summary tab](docs/screenshots/05_summary_tab.png) |
+
+The screenshots and GIF were captured from the running app with headless Chrome. The measurement values are participant 1's from the public dataset. More: [image tab](docs/screenshots/01_image_tab.png).
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-  subgraph Data["Data (RepOD doi:10.18150/TT8JVD)"]
-    R[Results.tab<br/>99 participants × 24 cols]
-    IMG[Images: meibography 198,<br/>ocular redness 99, tear meniscus 99]
+  subgraph Data["Data: RepOD doi:10.18150/TT8JVD"]
+    R["Results.tab<br/>99 participants x 24 columns"]
+    IMG["Images: meibography 198,<br/>ocular redness 99, tear meniscus 99"]
   end
   subgraph Pipeline["Analysis pipeline (scripts/)"]
-    F[fetch_dataset.py<br/>download + MD5 + unzip] --> E[eda.py / eda_clinical_deep.py<br/>eda_images.py]
-    E --> V[validate_image_mapping.py<br/>396/396 images ↔ participant + label]
-    V --> CB[compare_models.py<br/>5 tabular/image feature sets ×<br/>LR / RF / GB, shared 5-fold CV]
-    V --> CNN[train_image_cnn.py<br/>ResNet-18, participant-grouped 5-fold]
+    F["fetch_dataset.py<br/>download, MD5 check, unzip"] --> E["EDA and image audit<br/>396/396 images mapped"]
+    E --> CB["compare_models.py<br/>leakage feature sets, 5-fold CV"]
+    E --> CNN["train_image_cnn.py<br/>ResNet-18, grouped 5-fold"]
+    E --> EMB["extract_image_embeddings.py<br/>DINOv2 / CLIP / EfficientNet"]
+    CB --> NCV["nested_cv_experiments.py<br/>92 configs, 5x5 outer, 5-fold inner"]
+    EMB --> NCV
   end
   subgraph RAG["Evidence RAG (scripts/rag_core.py)"]
-    W[NEI + MedlinePlus pages<br/>robots.txt-checked fetch] --> CH[fixed / heading-aware /<br/>sentence chunking]
-    CH --> BM[BM25] & LSA[TF-IDF + SVD LSA]
-    BM & LSA --> RRF[hybrid RRF]
-    RRF --> ANS[extractive answer +<br/>citations / abstention]
-    ANS --> EV[evaluate_rag.py<br/>Recall@5, MRR, nDCG]
+    W["NEI and MedlinePlus pages<br/>robots.txt-checked fetch"] --> CH["3 chunking strategies"]
+    CH --> BM["BM25"]
+    CH --> LSA["TF-IDF + SVD (LSA)"]
+    BM --> RRF["hybrid RRF"]
+    LSA --> RRF
+    RRF --> ANS["extractive answer<br/>with citations or abstention"]
   end
   R --> F
   IMG --> F
-  CB --> APP[Streamlit app.py]
+  CB --> APP["Streamlit app.py"]
   CNN -. optional checkpoints .-> APP
   ANS --> APP
-  Q[User questionnaire<br/>context only] --> APP
+  Q["User questionnaire<br/>context only"] --> APP
 ```
 
-The app has five tabs: **image** (upload or camera; basic quality checks); **questionnaire** (self-reported context, never a model input); **clinical measurements** (the 8-feature random forest refit on all 99 records); **evidence chat** (retrieval with citations, or abstention); and **summary**. Outputs are kept separate and are never fused into one "risk score". Personal phone photos are never sent to the CNN. Only a user-confirmed standardized clinical image of a trained modality is, and only when the checkpoints exist locally.
+The app has five tabs:
 
-## Dataset and licence
+- **Image:** upload or camera capture, with basic quality checks.
+- **Questionnaire:** self-reported context only; it is never a model input.
+- **Clinical measurements:** the 8-feature random forest refit on all 99 records.
+- **Evidence chat:** retrieval with citations, or abstention.
+- **Summary.**
 
-**Garaszczuk, I. (2025). *Dry eye disease diagnosis based on criteria recommended in Dry Eye Workshop II report*. RepOD, Wrocław University of Science and Technology. [doi:10.18150/TT8JVD](https://doi.org/10.18150/TT8JVD).** The RepOD landing page lists the licence as **CC BY 4.0**; the deposited `Readme.txt` states CC0 1.0. This repo attributes under CC BY 4.0. Funding: NCN MINIATURA 2023/07/X/NZ7/00311.
+Outputs stay separate and are never fused into a single "risk score". Personal phone photos are never sent to the CNN.
 
-- 99 participants (63 DED / 36 control), one eye each; 24 tabular columns: OSDI, DEQ-5, tear osmolarity, first and mean NIKBUT, tear-meniscus height, four ocular-redness scores, corneal and conjunctival staining, meiboscale, lipid layer, blink rate, age, sex, and lab temperature and humidity.
-- Images used here: 198 meibography BMPs (upper + lower lid), 99 ocular-redness PNGs, 99 tear-meniscus PNGs = **396 images**. All 396 map to a clinical participant, and the filename group (DED/CNTRL) agrees with the table label for every image ([`reports/image_mapping_summary.json`](reports/image_mapping_summary.json)).
-- **The dataset is not committed.** `scripts/fetch_dataset.py` downloads it from RepOD, verifies MD5s and extracts the archives into `data/raw/`.
-- **Label definition:** according to the dataset README, groups were assigned with the TFOS DEWS II protocol: a symptom score (OSDI/DEQ-5) plus a homeostasis marker (NIKBUT, osmolarity or ocular-surface staining). See the leakage analysis below.
+## Highlights
 
-RAG corpus: four public pages from the [National Eye Institute](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/dry-eye) ([causes](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/dry-eye/causes-dry-eye)) and MedlinePlus ([dry eye syndrome](https://medlineplus.gov/ency/article/000426.htm), [Schirmer test](https://medlineplus.gov/ency/article/003501.htm)), with provenance in [`data/processed/rag_document_manifest.csv`](data/processed/rag_document_manifest.csv). Five TFOS DEWS II pages were also requested; their `robots.txt` disallows fetching, so they were skipped and recorded as failures. The page text itself is not committed and is re-fetched by the script.
+- **Nested, participant-grouped CV.** The outer loop is 5 repeats × StratifiedGroupKFold(5), and all model, feature and hyper-parameter selection happens in an inner 5-fold loop. All 92 configurations and the 4 nested procedures are logged in [`reports/experiments.csv`](reports/experiments.csv). Per-configuration outer scores are recorded for transparency, never used for selection.
+- **Explicit label-leakage audit.** The 8 variables that define the DEWS II label are excluded from every non-leaky model. The leaky results are kept and labelled rather than hidden.
+- **Honest statistics.** Paired comparisons use the Nadeau–Bengio corrected resampled t-test. The README also reports the winner's-curse gap: the selected tabular configuration averaged 0.749 AUC in the inner loop but 0.660 on the outer folds.
+- **A broad model search.** It covers TabPFN v2, CatBoost, LightGBM, L1, L2 and elastic-net logistic regression, RBF SVM, engineered features, frozen DINOv2-small, CLIP ViT-B/32 and EfficientNet-B0 embeddings with in-fold PCA, handcrafted meibography texture features, and late fusion.
+- **Data audit.** All 396 images map to a clinical participant, and every filename group matches its table label. The audit also surfaced 5 exact-duplicate image groups and 353 near-duplicate candidate pairs.
+- **A cited-evidence assistant.** It compares BM25, LSA and hybrid RRF retrieval over three chunking strategies, measured by Recall@5, MRR and nDCG. Answers are extractive with citations, and it abstains when the evidence is weak. **No LLM is used.**
 
-## How to run
+## Quickstart
 
-Python 3.11 (tested with 3.11.9 on Windows 11). From the repo root:
+Python 3.11 (tested with 3.11.9 on Windows 11).
 
 ```bash
+git clone https://github.com/punitgauttam/dry-eye-insomnia-detection.git
+cd dry-eye-insomnia-detection
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt          # core pipeline + app
-pip install -r requirements-cnn.txt      # optional: ResNet-18 (torch / torchvision)
+pip install -r requirements.txt
+python scripts/fetch_dataset.py --include-images     # downloads the public dataset into data/raw/
+python -m unittest discover -s tests -v
+streamlit run app.py                                 # http://localhost:8501
 ```
+
+Full pipeline:
 
 | Stage | Command | Main outputs |
 |---|---|---|
 | 1. Fetch data | `python scripts/fetch_dataset.py --include-images` | `data/raw/`, [`reports/download_manifest.json`](reports/download_manifest.json) |
-| 2a. Tabular EDA | `python scripts/eda.py --input data/raw/Results.tab` then `python scripts/eda_clinical_deep.py` | [`reports/eda_report.html`](reports/eda_report.html), [`reports/eda_plots/`](reports/eda_plots/), [`reports/clinical_deep_eda_plots/`](reports/clinical_deep_eda_plots/) |
+| 2a. Tabular EDA | `python scripts/eda.py --input data/raw/Results.tab` then `python scripts/eda_clinical_deep.py` | [`reports/eda_report.html`](reports/eda_report.html), [`reports/eda_plots/`](reports/eda_plots/) |
 | 2b. Image EDA + mapping audit | `python scripts/eda_images.py` then `python scripts/validate_image_mapping.py` | [`reports/image_eda_report.html`](reports/image_eda_report.html), [`reports/image_mapping_summary.json`](reports/image_mapping_summary.json) |
-| 3a. Baselines | `python scripts/train_clinical_baseline.py` → `python scripts/train_image_baseline.py` → `python scripts/compare_models.py` | [`reports/model_comparison/`](reports/model_comparison/) |
-| 3b. ResNet-18 (optional, ~1 h on CPU) | `python scripts/train_image_cnn.py` | [`reports/image_cnn/final_metrics.json`](reports/image_cnn/final_metrics.json), checkpoints (git-ignored) |
-| 3c. Results table | `python scripts/make_results_table.py` | [`reports/results_tables.md`](reports/results_tables.md) |
+| 3a. Single-split baselines | `python scripts/train_clinical_baseline.py` → `python scripts/train_image_baseline.py` → `python scripts/compare_models.py` | [`reports/model_comparison/`](reports/model_comparison/) |
+| 3b. ResNet-18 (optional, ~1 h on CPU) | `pip install -r requirements-cnn.txt` then `python scripts/train_image_cnn.py` | [`reports/image_cnn/final_metrics.json`](reports/image_cnn/final_metrics.json) |
+| 3c. Nested CV | `pip install -r requirements-cnn.txt -r requirements-experiments.txt` → `python scripts/extract_image_embeddings.py` → `python scripts/nested_cv_experiments.py` | [`reports/experiments.csv`](reports/experiments.csv), [`reports/nested_cv/`](reports/nested_cv/) |
+| 3d. Results table | `python scripts/make_results_table.py` | [`reports/results_tables.md`](reports/results_tables.md) |
 | 4. RAG build + eval | `python scripts/fetch_rag_documents.py` → `python scripts/ingest_rag_documents.py` → `python scripts/evaluate_rag.py --top-k 5` | [`reports/rag/`](reports/rag/) |
-| 5. App | `streamlit run app.py` | http://localhost:8501 |
-| Tests | `python -m unittest discover -s tests -v` | 13 tests |
 
-Optional image-feature audits: `scripts/diagnose_image_features.py` and `scripts/inspect_rgb_channels.py`. One-off question: `python scripts/ask_rag.py "What does the Schirmer test measure?"`.
+### Full results
 
-## Results
+#### Nested cross-validation (final protocol)
 
-**n = 99 participants (63 DED / 36 control).** Classification uses one fixed **stratified 5-fold CV split (seed 42)** shared by all tabular and image-feature models. Imputation and scaling are fitted inside each training fold. The metrics are pooled **out-of-fold** predictions, with per-fold mean ± SD alongside. The ResNet-18 uses **StratifiedGroupKFold (5 folds, grouped by participant)**; its image probabilities are averaged per participant, and it is evaluated after a fixed 8 epochs (the validation fold is not used to pick the epoch). All values are copied from [`reports/results_tables.md`](reports/results_tables.md), truncated to 3 decimals and never rounded up. No hyper-parameters were tuned.
+- **Outer loop:** 5 repeats × StratifiedGroupKFold(5) grouped by participant, seeds 2026–2030, giving 25 outer test folds.
+- **Inner loop:** StratifiedKFold(5) on the outer training data only, selecting by mean inner ROC-AUC.
+- **Excluded label-defining variables:** OSDI, DEQ-5, first and mean NIKBUT, both osmolarities, and corneal and conjunctival staining.
+- **Search space:** 92 configurations: 38 tabular and 54 image.
+- **Source:** [`reports/nested_cv/nested_summary.json`](reports/nested_cv/nested_summary.json).
 
-### Classification and label leakage
+| Nested procedure | Outer ROC-AUC mean ± SD | vs. fixed LR baseline (0.695 ± 0.105), paired | 95% CI | p (corrected) |
+|---|---:|---:|---|---:|
+| Tabular (38 configs, incl. TabPFN v2, CatBoost, LightGBM, SVM, penalised LR) | 0.660 ± 0.124 | −0.0346 | −0.124 to 0.054 | 0.433 |
+| Image (54 configs: frozen embeddings, texture and colour statistics) | 0.545 ± 0.122 | −0.1495 | −0.334 to 0.035 | 0.107 |
+| Late fusion, average | 0.592 ± 0.110 | −0.1026 | −0.256 to 0.050 | 0.180 |
+| Late fusion, stacked | 0.581 ± 0.112 | −0.1136 | −0.281 to 0.054 | 0.175 |
+
+**Other paired comparisons:**
+
+- Nested image vs. image-statistics LR (0.590 ± 0.113): −0.0444, p = 0.555.
+- Nested image vs. ResNet-18, re-run on the ResNet's own 5 participant folds: +0.0325 (95% CI −0.238 to 0.303, p = 0.755, 5 folds).
+
+**What helped and what did not:**
+
+- **Strongest tabular families, descriptive only.** TabPFN v2 averaged 0.723 across its outer folds, and the best L2 logistic regression configuration (C = 0.01) reached 0.725. Because the inner loop chooses among many close configurations, the selected model scored 0.660 on the outer folds, below its 0.749 inner score.
+- **Feature engineering did not help.** Adding nine engineered features (redness means and asymmetries, meibography aggregates, a meniscus × blink interaction) gave no gain.
+- **Frozen image embeddings did not help.** DINOv2, CLIP and EfficientNet embeddings with PCA did not exceed simple colour statistics.
+- **Fusion lowered the score.** Adding the weak image signal to the tabular model reduced AUC.
+
+#### Single 5-fold CV and label leakage (earlier protocol, kept for reference)
+
+These results use one fixed stratified 5-fold split (seed 42) with no tuning. They report pooled out-of-fold AUC, with the per-fold mean ± SD alongside. The ResNet-18 uses StratifiedGroupKFold(5) with a fixed 8 epochs. Source: [`reports/results_tables.md`](reports/results_tables.md).
 
 | Feature set | Leakage status | Model | ROC-AUC (pooled OOF) | Fold mean ± SD | Balanced acc. |
 |---|---|---|---:|---:|---:|
-| All 19 clinical + symptom variables (excl. lab temperature / humidity) | **leaky**: includes the DEWS II criteria | Random forest | 0.909 | 0.908 ± 0.056 | 0.823 |
+| All 19 clinical + symptom variables | **leaky**: includes the DEWS II criteria | Random forest | 0.909 | 0.908 ± 0.056 | 0.823 |
 | OSDI + DEQ-5 only | **leaky**: part of the label definition | Gradient boosting | 0.820 | 0.820 ± 0.072 | 0.785 |
-| Clinical-8 (blink rate, TMH, 4× redness, 2× osmolarity), used by the app | partly leaky (osmolarity is a DEWS II marker) | Random forest | 0.688 | 0.689 ± 0.148 | 0.642 |
-| Non-criteria clinical (11 vars: age, sex, blink rate, TMH, 4× redness, 2× meiboscale, lipid layer) | excludes every DEWS II variable | Logistic regression | 0.684 | 0.694 ± 0.167 | 0.644 |
-| 24 colour/texture statistics from the 4 image slots | image-only | Logistic regression | 0.579 | 0.559 ± 0.139 | 0.587 |
+| Clinical-8 (used by the app) | partly leaky (osmolarity is a DEWS II marker) | Random forest | 0.688 | 0.689 ± 0.148 | 0.642 |
+| Non-criteria clinical (11 variables) | excludes every DEWS II variable | Logistic regression | 0.684 | 0.694 ± 0.167 | 0.644 |
+| 24 colour/texture statistics from 4 image slots | image-only | Logistic regression | 0.579 | 0.559 ± 0.139 | 0.587 |
 | 396 images, 3 modalities | image-only | ResNet-18 (ImageNet init; layer4 + head fine-tuned) | 0.583 | 0.595 ± 0.110 | 0.511 |
 | — | — | Prior-only dummy | 0.479 | — | 0.500 |
 
-All three models (logistic regression, random forest, gradient boosting) for every feature set are in [`reports/results_tables.md`](reports/results_tables.md) and [`reports/model_comparison/metrics.csv`](reports/model_comparison/metrics.csv), along with confusion counts, precision, recall and F1.
+An earlier unpublished run reported ResNet-18 ROC-AUC 0.693, but it chose each fold's epoch on that same validation fold. The fixed-epoch protocol above scores 0.583.
 
-**Reading this honestly:**
+#### RAG retrieval
 
-- High scores with symptom scores or DEWS II signs (0.82–0.91) largely reflect how the label was constructed. They are not evidence of a useful predictor.
-- Without any label-defining variables, the best tabular model reaches ROC-AUC 0.684. Fold SDs are about 0.10–0.17 with n = 99, so the differences between the non-leaky models are within noise.
-- Simple image statistics and the ResNet-18 are close to chance. An earlier unpublished run reported ResNet-18 ROC-AUC 0.693, but it chose each fold's epoch on that same validation fold. With the fixed 8-epoch protocol, the ResNet-18 scores 0.583. Image EDA also found 5 exact-duplicate image groups and 353 near-duplicate candidate pairs ([`reports/image_eda_summary.json`](reports/image_eda_summary.json)).
+- **Corpus:** 4 documents, chunked three ways: fixed (50 chunks), heading-aware (51 chunks) and sentence-group (51 chunks).
+- **Evaluation set:** 10 project-authored questions, 8 answerable and 2 deliberately unanswerable.
+- **Query expansion:** hand-written keywords overlap the evaluation questions, so the fair numbers are those with expansion **off**:
 
-### RAG retrieval
+| Retrieval (expansion off) | Chunking | Recall@5 | MRR | nDCG@5 | Abstention acc. |
+|---|---|---:|---:|---:|---:|
+| BM25 | fixed / heading-aware / sentence | 0.8958 / 0.8958 / 0.8958 | 0.9375 / 1.0 / 1.0 | 0.9597 / 0.9835 / 0.9835 | 0.9 |
+| LSA (TF-IDF + SVD) | fixed / heading-aware / sentence | 0.8333 / 0.8333 / 0.8333 | 0.9375 / 0.9375 / 0.9375 | 0.9423 / 0.9541 / 0.9541 | 0.9 |
+| Hybrid RRF (k = 60) | fixed / heading-aware / sentence | 0.8958 / 0.8333 / 0.8333 | 1.0 / 1.0 / 1.0 | 0.9859 / 0.9859 / 0.9859 | 0.9 |
 
-The corpus has 4 documents. Chunking produced **fixed** chunks (1,000 chars with 150 overlap → 50 chunks), **heading-aware recursive** chunks (≤1,000 chars on section and paragraph boundaries → 51 chunks) and **sentence-group** chunks (≤1,000 chars → 51 chunks). The evaluation uses **10 project-authored questions**: 8 answerable, each with author-assigned relevant document IDs, and 2 deliberately unanswerable. Relevance is judged at document level at top-5.
+**Notes on the RAG evaluation:**
 
-`rag_core.retrieve` can append hand-written domain keywords to test, symptom, treatment and screen questions. Those keywords overlap the evaluation questions, so **the fair numbers are the ones with expansion off**:
-
-| Retrieval (query expansion **off**) | Chunking | Recall@5 | Precision@5 | MRR | nDCG@5 | Abstention acc. |
-|---|---|---:|---:|---:|---:|---:|
-| BM25 | fixed / heading-aware / sentence | 0.8958 / 0.8958 / 0.8958 | 0.825 / 0.825 / 0.825 | 0.9375 / 1.0 / 1.0 | 0.9597 / 0.9835 / 0.9835 | 0.9 |
-| LSA (TF-IDF + SVD) | fixed / heading-aware / sentence | 0.8333 / 0.8333 / 0.8333 | 0.825 / 0.825 / 0.825 | 0.9375 / 0.9375 / 0.9375 | 0.9423 / 0.9541 / 0.9541 | 0.9 |
-| Hybrid RRF (k = 60) | fixed / heading-aware / sentence | 0.8958 / 0.8333 / 0.8333 | 0.875 / 0.85 / 0.85 | 1.0 / 1.0 / 1.0 | 0.9859 / 0.9859 / 0.9859 | 0.9 |
-
-With expansion on, Recall@5 is 0.8958–0.9583 and abstention accuracy is 1.0 for all nine combinations ([full table](reports/results_tables.md)).
-
-**What the RAG design is and is not:**
-
-- **Retrieval.** BM25 (k1 = 1.5, b = 0.75) is implemented directly. "Dense" retrieval is TF-IDF (1–2-grams) reduced with truncated SVD (LSA, ≤96 dims), not a neural embedding model. Hybrid fuses the two rankings with reciprocal-rank fusion (k = 60).
-- **Answering.** It is extractive: query-term overlap selects 1–3 source sentences, and each carries a citation (title, URL, section). **No LLM is used.**
-- **Abstention.** Abstention is rule-based: a low-score threshold, a sentence-overlap threshold, and two regex guards (individual screen-time "dose" questions and photo-based diagnosis). Those guards match the two unanswerable evaluation questions, so abstention accuracy here is not evidence of general abstention ability.
+- **Abstention is rule-based.** The regex guards match the two unanswerable evaluation questions, so 0.9 abstention accuracy is not evidence of general abstention ability.
 - **Known failure.** With expansion off, "How can dry eye be managed?" wrongly abstains in all nine chunking × retrieval combinations.
 
-## App screenshots
+### Dataset and licence
 
-Captured by driving the running app with headless Chrome. The measurement values are participant 1's from the public dataset.
+**Garaszczuk, I. (2025). *Dry eye disease diagnosis based on criteria recommended in Dry Eye Workshop II report*. RepOD, Wrocław University of Science and Technology. [doi:10.18150/TT8JVD](https://doi.org/10.18150/TT8JVD).**
 
-| Image tab | Evidence chat (cited answer + abstention) | Summary |
-|---|---|---|
-| ![Image tab](docs/screenshots/01_image_tab.png) | ![Evidence chat](docs/screenshots/04_evidence_chat_abstain.png) | ![Summary tab](docs/screenshots/05_summary_tab.png) |
-
-## Limitations
-
-- **Small n.** There are 99 participants from one site and one device (Oculus Keratograph 5M). All estimates come from internal cross-validation; there is no external or prospective validation, and fold-to-fold variance is large.
-- **Label leakage.** The label is defined from symptom scores and tear-film tests, so models using them are partly circular (see above). Even the "non-criteria" set may correlate with the label through clinical pathways.
-- **Not a diagnostic tool.** This is educational research software. Outputs are uncalibrated and must not be used to diagnose, triage or choose treatment. The app's clinical model is refit on all 99 records for demonstration only.
-- **Phone photos are not clinical images.** The image models were trained on standardized Keratograph captures. The app only reports brightness, contrast and red-pixel summaries for personal photos; these are not redness scores or disease measures.
-- **Image audit.** The image-to-participant mapping is derived from filenames and is internally consistent. Exact and near-duplicate images across participants remain an unresolved generalization risk.
-- **Tiny RAG evaluation.** There are 4 source pages and 10 self-authored questions, and the abstention rules and query expansion were written alongside them. No human or clinician review of answer faithfulness has been done.
-
-## Future work
-
-- External validation on an independent cohort. Nested CV or bootstrap confidence intervals for every metric.
-- Evaluate the CNN per modality, add duplicate-aware grouping, and try stronger augmentation or self-supervised pre-training on meibography.
-- A larger, permissively licensed RAG corpus. A neural embedding model and cross-encoder re-ranker, compared against BM25 and LSA. An independently written question set with graded relevance, and clinician review of answers.
-- Learned or calibrated abstention in place of hand-written guards. An optional LLM generator that is held to cited spans.
+- **Licence.** The RepOD landing page lists CC BY 4.0, while the deposited `Readme.txt` states CC0 1.0. This repo attributes under CC BY 4.0.
+- **Contents.** 99 participants, one eye each, with 24 tabular columns. Images: 198 meibography, 99 ocular-redness and 99 tear-meniscus images.
+- **Label definition.** Groups were assigned with the TFOS DEWS II protocol: a symptom score (OSDI or DEQ-5) plus a homeostasis marker (NIKBUT, osmolarity or ocular-surface staining).
+- **The dataset is not committed.** `scripts/fetch_dataset.py` downloads it and verifies the MD5 checksums.
+- **RAG corpus.** Public pages from the [National Eye Institute](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/dry-eye) and [MedlinePlus](https://medlineplus.gov/ency/article/000426.htm). Their text is re-fetched by the script, not committed. TFOS pages were skipped because their `robots.txt` disallows fetching.
 
 ## Repository layout
 
 ```
-app.py                     Streamlit app (5 tabs)
-scripts/                   pipeline stages (see "How to run")
-  rag_core.py              chunking, BM25 / LSA / RRF retrieval, extractive answers
-  user_journey.py          input validation and model inference used by the app
-tests/                     unittest suite (pipeline, RAG, Streamlit AppTest)
-reports/                   generated metrics, plots and audits (committed)
-data/processed/            RAG manifest + evaluation questions (dataset itself git-ignored)
-docs/screenshots/          app screenshots
+app.py                          Streamlit app (5 tabs)
+scripts/
+  fetch_dataset.py              download + MD5 verification + extraction
+  eda*.py, validate_image_mapping.py   EDA and image-to-participant audit
+  compare_models.py             single-split baselines and leakage feature sets
+  train_image_cnn.py            ResNet-18, participant-grouped CV
+  extract_image_embeddings.py   frozen DINOv2 / CLIP / EfficientNet embeddings
+  nested_cv_experiments.py      nested CV, config log, paired tests
+  rag_core.py                   chunking, BM25 / LSA / RRF retrieval, extractive answers
+  user_journey.py               input validation and inference used by the app
+tests/                          unittest suite (pipeline, RAG, Streamlit AppTest)
+reports/                        generated metrics, plots and audits (committed)
+data/processed/                 RAG manifest + evaluation questions (dataset git-ignored)
+docs/assets/, docs/screenshots/ banner, demo GIF, screenshots
+requirements*.txt               pinned core, CNN and experiment dependencies
 ```
 
-## Licence
+## Limitations and next steps
 
-Code: [MIT](LICENSE). Dataset: see [Dataset and licence](#dataset-and-licence). Its own terms apply, and the data is not redistributed here. Public-source page text belongs to NEI and MedlinePlus.
+**This is a research prototype, not a diagnostic tool.** Its outputs are uncalibrated and must not be used to diagnose, triage or choose treatment.
+
+**Limitations:**
+
+- **Small n.** There are 99 participants from one site and one device (Oculus Keratograph 5M). There is no external or prospective validation, and fold-to-fold variance is large: outer-fold SDs are about 0.11–0.12.
+- **Label leakage.** The label is defined from symptom scores and tear-film tests. Even the non-criteria variables may correlate with the label through clinical pathways.
+- **Phone photos are not clinical images.** For personal photos, the app reports only brightness, contrast and red-pixel summaries.
+- **Duplicate images.** Exact and near-duplicate images across participants remain an unresolved generalization risk.
+- **Tiny RAG evaluation.** There are 4 source pages and 10 self-authored questions, and no clinician review of answers.
+
+**Next steps:**
+
+- **Insomnia detection (future work, not yet implemented).** Add a sleep-quality questionnaire branch (for example, validated insomnia severity scales) and study its relationship with dry-eye symptoms. This needs a dataset that has both measurements.
+- **External validation** on an independent cohort, plus duplicate-aware grouping of images.
+- **Self-supervised pre-training** on meibography and per-modality CNN evaluation.
+- **A better RAG corpus and retriever.** Use a larger, permissively licensed corpus, neural embeddings with a cross-encoder re-ranker, an independently written question set, and learned or calibrated abstention.
+
+## Author
+
+**Punit Kumar Gautam**, MS in Artificial Intelligence, Plaksha University. [![LinkedIn](https://img.shields.io/badge/LinkedIn-Punit%20Gautam-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/punit-gautam-a24575251)
+
+Code is released under the [MIT licence](LICENSE). The dataset has its own terms and is not redistributed here. Public-source page text belongs to NEI and MedlinePlus.

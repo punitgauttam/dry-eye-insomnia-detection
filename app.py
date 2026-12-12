@@ -42,8 +42,8 @@ def clear_image_state():
         st.session_state.camera_capture = None
 
 
-st.set_page_config(page_title="Dry Eye AI Research Demo", page_icon="👁️", layout="wide")
-st.title("👁️ Dry Eye AI — Research Demonstration")
+st.set_page_config(page_title="Dry Eye Detection — Research Demo", page_icon="👁️", layout="wide")
+st.title("👁️ Dry Eye Detection — Research Demonstration")
 st.caption("Separate image checks, user-reported context, exploratory models, and cited public evidence")
 st.warning(
     "Research prototype only. It cannot diagnose dry-eye disease or recommend personal treatment. "
