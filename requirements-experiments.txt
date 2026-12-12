@@ -1,0 +1,10 @@
+# Optional: nested-CV experiments (scripts/extract_image_embeddings.py, scripts/nested_cv_experiments.py)
+-r requirements-cnn.txt
+catboost==1.2.10
+lightgbm==4.7.0
+transformers==5.27.1
+huggingface_hub==2.7.0
+tabpfn==10.3.0
+# TabPFN weights: the public TabPFN v2 classifier checkpoint (tabpfn-v2-classifier.ckpt from the
+# Hugging Face repo Prior-Labs/TabPFN-v2-clf, Prior Labs licence). Pass it with --tabpfn-ckpt;
+# newer default TabPFN weights require a Prior Labs login, which this project does not use.

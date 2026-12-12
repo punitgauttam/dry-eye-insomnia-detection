@@ -1,5 +1,5 @@
 {
-  "input": "D:\\dry_eye_ai_starter\\dry_eye_ai_starter\\data\\raw\\Results.tab",
+  "input": "data/raw/Results.tab",
   "rows": 99,
   "columns": 24,
   "duplicate_rows": 0,
@@ -35,6 +35,6 @@
   "categorical_columns": [],
   "conversion_issues": [],
   "image_count": 396,
-  "reports_directory": "D:\\dry_eye_ai_starter\\dry_eye_ai_starter\\reports",
+  "reports_directory": "reports",
   "caution": "Exploratory analysis only. Validate data definitions and participant linkage before model training."
 }

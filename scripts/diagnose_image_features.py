@@ -166,7 +166,7 @@ def diagnose_original_images():
         record = {
             "inventory_row": int(i),
             "relative_path": str(row[path_col]),
-            "absolute_path": str(path),
+            "resolved_path": path.relative_to(ROOT).as_posix() if path.is_relative_to(ROOT) else path.name,
         }
 
         if modality_col:

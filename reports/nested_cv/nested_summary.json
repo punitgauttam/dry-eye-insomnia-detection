@@ -1,0 +1,164 @@
+{
+  "protocol": {
+    "outer": "5 repeats x StratifiedGroupKFold(5) grouped by participant, seeds 2026..2030",
+    "inner": "StratifiedKFold(5), selection by mean inner ROC-AUC",
+    "n_participants": 99,
+    "class_counts": {
+      "DED": 63,
+      "control": 36
+    },
+    "excluded_leaky_variables": [
+      "Conjunctival_Staining",
+      "Corneal_Staining",
+      "DEQ5_Score",
+      "First_NIKBUT",
+      "Mean_NIKBUT",
+      "OSDI_Score",
+      "Tear_Osmolarity_Left",
+      "Tear_Osmolarity_Right"
+    ]
+  },
+  "n_configurations": 92,
+  "n_tabular_configurations": 38,
+  "n_image_configurations": 54,
+  "tabpfn_used": true,
+  "headline_outer_auc": {
+    "nested_tabular": {
+      "mean": 0.6607600732600732,
+      "sd": 0.12484699293406541
+    },
+    "nested_image": {
+      "mean": 0.5457738095238096,
+      "sd": 0.1226968531062286
+    },
+    "fusion_average": {
+      "mean": 0.5927380952380952,
+      "sd": 0.1100905986693546
+    },
+    "fusion_stacked": {
+      "mean": 0.5816849816849817,
+      "sd": 0.11267147613417766
+    }
+  },
+  "inner_selection_counts": {
+    "T010": 4,
+    "T000": 4,
+    "I060": 4,
+    "I062": 4,
+    "T015": 3,
+    "I044": 3,
+    "I053": 3,
+    "T013": 2,
+    "T009": 2,
+    "T033": 2,
+    "I061": 2,
+    "T036": 1,
+    "T014": 1,
+    "T037": 1,
+    "T022": 1,
+    "T032": 1,
+    "T027": 1,
+    "T011": 1,
+    "T031": 1,
+    "I078": 1,
+    "I070": 1,
+    "I090": 1,
+    "I079": 1,
+    "I083": 1,
+    "I052": 1,
+    "I088": 1,
+    "I047": 1,
+    "I069": 1
+  },
+  "paired_tests": {
+    "baseline_definition": "T002: clinical_raw11 + LogReg-L2 C=1 (the 0.684 non-leaky baseline), on the same outer folds",
+    "baseline_outer_auc_mean_sd": [
+      0.6953663003663004,
+      0.10595151629009725
+    ],
+    "image_stats_baseline_outer_auc_mean_sd": [
+      0.5902197802197802,
+      0.11374236066812841
+    ],
+    "nested_tabular_vs_tabular_baseline": {
+      "mean_diff": -0.03460622710622709,
+      "ci95": [
+        -0.12419016030851895,
+        0.05497770609606476
+      ],
+      "t": -0.7972829478990503,
+      "df": 24,
+      "p_value": 0.43310424804670566,
+      "n_folds": 25
+    },
+    "fusion_average_vs_tabular_baseline": {
+      "mean_diff": -0.10262820512820511,
+      "ci95": [
+        -0.25606467123338184,
+        0.05080826097697158
+      ],
+      "t": -1.3804684787342227,
+      "df": 24,
+      "p_value": 0.18016543692898848,
+      "n_folds": 25
+    },
+    "fusion_stacked_vs_tabular_baseline": {
+      "mean_diff": -0.11368131868131864,
+      "ci95": [
+        -0.2816401407718301,
+        0.054277503409192795
+      ],
+      "t": -1.3969299569385674,
+      "df": 24,
+      "p_value": 0.17521871832061398,
+      "n_folds": 25
+    },
+    "nested_image_vs_tabular_baseline": {
+      "mean_diff": -0.14959249084249082,
+      "ci95": [
+        -0.33426623642199005,
+        0.03508125473700843
+      ],
+      "t": -1.6718333497343871,
+      "df": 24,
+      "p_value": 0.10754654766684552,
+      "n_folds": 25
+    },
+    "nested_image_vs_image_stats_baseline": {
+      "mean_diff": -0.04444597069597069,
+      "ci95": [
+        -0.19804477147876118,
+        0.10915283008681978
+      ],
+      "t": -0.5972180415607324,
+      "df": 24,
+      "p_value": 0.5559549109073432,
+      "n_folds": 25
+    },
+    "nested_image_vs_resnet18_on_resnet_folds": {
+      "mean_diff": 0.03253205128205128,
+      "ci95": [
+        -0.23870886369252414,
+        0.3037729662566267
+      ],
+      "t": 0.3330008474295306,
+      "df": 4,
+      "p_value": 0.7558559981368449,
+      "n_folds": 5,
+      "nested_image_fold_aucs": [
+        0.7582,
+        0.6264,
+        0.6044,
+        0.6979,
+        0.4524
+      ],
+      "resnet18_fold_aucs": [
+        0.7582,
+        0.4835,
+        0.5385,
+        0.5417,
+        0.6548
+      ]
+    }
+  }
+}

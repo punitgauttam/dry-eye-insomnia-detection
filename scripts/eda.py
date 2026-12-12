@@ -735,7 +735,7 @@ def main():
     )
 
     summary_json = {
-        "input": str(input_path),
+        "input": input_path.relative_to(ROOT).as_posix() if input_path.is_relative_to(ROOT) else input_path.name,
         "rows": int(len(df)),
         "columns": int(len(df.columns)),
         "duplicate_rows": duplicate_rows,
@@ -746,7 +746,7 @@ def main():
         "categorical_columns": categorical,
         "conversion_issues": issues,
         "image_count": int(len(images)),
-        "reports_directory": str(REPORTS),
+        "reports_directory": REPORTS.relative_to(ROOT).as_posix(),
         "caution": (
             "Exploratory analysis only. Validate data definitions and "
             "participant linkage before model training."
