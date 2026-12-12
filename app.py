@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import hashlib
+import math
 import sys
 from pathlib import Path
 
@@ -165,7 +166,7 @@ with image_tab:
                 st.caption(
                     (
                         "The saved five-fold ResNet-18 ensemble had internal participant-grouped CV ROC-AUC "
-                        f"{result['validation_auc']:.3f}. "
+                        f"{math.floor(result['validation_auc'] * 1000) / 1000:.3f}. "
                         if result.get("validation_auc") is not None
                         else "Saved five-fold ResNet-18 ensemble (cross-validation report not found). "
                     )
@@ -259,7 +260,7 @@ with model_tab:
         st.metric("DED-class model score", f"{prediction['ded_class_score']:.3f}")
         st.caption(
             "The same random-forest baseline, with median imputation and its saved settings, is refit on all 99 records for this demonstration. "
-            (f"Its internal five-fold ROC-AUC was {prediction['validation_auc']:.3f}; " if prediction.get("validation_auc") is not None else "")
+            + (f"Its internal five-fold ROC-AUC was {math.floor(prediction['validation_auc'] * 1000) / 1000:.3f}; " if prediction.get("validation_auc") is not None else "")
             + "the new input's score is not an externally validated or calibrated risk estimate."
         )
     else:
