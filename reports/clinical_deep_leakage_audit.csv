@@ -1,0 +1,3 @@
+column,unique_values,reasons
+ID,99,POTENTIAL_IDENTIFIER
+DED,2,TARGET_COLUMN_NOT_A_FEATURE

@@ -1,0 +1,9 @@
+modality_folder,filename_group,eyelid,count
+Meibography,CONTROL,LOWER,36
+Meibography,CONTROL,UPPER,36
+Meibography,DED,LOWER,63
+Meibography,DED,UPPER,63
+Ocular_Redness,CONTROL,,36
+Ocular_Redness,DED,,63
+Tear_Meniscus_Height,CONTROL,,36
+Tear_Meniscus_Height,DED,,63

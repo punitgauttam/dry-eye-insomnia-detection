@@ -1,0 +1,107 @@
+{
+  "participants": 99,
+  "class_counts": {
+    "0": 36,
+    "1": 63
+  },
+  "seed": 42,
+  "folds": 5,
+  "validation": "One fixed StratifiedKFold assignment over sorted participant IDs, shared across all evaluated feature sets and models.",
+  "tabular_feature_sets": {
+    "All tabular (incl. DEWS II criteria)": {
+      "features": [
+        "Age",
+        "Gender",
+        "Blinking_Frequency",
+        "Tear_Meniscus_Height_mm",
+        "Redness_Bulbar_Temporal",
+        "Redness_Bulbar_Nasal",
+        "Redness_Limbal_Temporal",
+        "Redness_Limbal_Nasal",
+        "Meiboscale_Lower",
+        "Meiboscale_Upper",
+        "Lipid_Layer_Thickness",
+        "OSDI_Score",
+        "DEQ5_Score",
+        "First_NIKBUT",
+        "Mean_NIKBUT",
+        "Tear_Osmolarity_Right",
+        "Tear_Osmolarity_Left",
+        "Corneal_Staining",
+        "Conjunctival_Staining"
+      ],
+      "leakage_note": "Label-leaky upper bound: includes symptom scores and DEWS II homeostasis markers."
+    },
+    "Symptom scores only (OSDI, DEQ-5)": {
+      "features": [
+        "OSDI_Score",
+        "DEQ5_Score"
+      ],
+      "leakage_note": "Label-leaky: symptom scores are part of the DED definition."
+    },
+    "Clinical-8 baseline (used by the app)": {
+      "features": [
+        "Blinking_Frequency",
+        "Tear_Meniscus_Height_mm",
+        "Redness_Bulbar_Temporal",
+        "Redness_Bulbar_Nasal",
+        "Redness_Limbal_Temporal",
+        "Redness_Limbal_Nasal",
+        "Tear_Osmolarity_Right",
+        "Tear_Osmolarity_Left"
+      ],
+      "leakage_note": "Partly leaky: includes tear osmolarity, a DEWS II homeostasis marker."
+    },
+    "Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)": {
+      "features": [
+        "Age",
+        "Gender",
+        "Blinking_Frequency",
+        "Tear_Meniscus_Height_mm",
+        "Redness_Bulbar_Temporal",
+        "Redness_Bulbar_Nasal",
+        "Redness_Limbal_Temporal",
+        "Redness_Limbal_Nasal",
+        "Meiboscale_Lower",
+        "Meiboscale_Upper",
+        "Lipid_Layer_Thickness"
+      ],
+      "leakage_note": "Excludes every variable named in the DEWS II diagnostic rule."
+    }
+  },
+  "label_definition_note": "Dataset README: groups assigned with the TFOS DEWS II diagnostic protocol (symptom score plus a homeostasis marker).",
+  "image_feature_count": 24,
+  "image_features": [
+    "Meibography__LOWER__mean_red",
+    "Meibography__UPPER__mean_red",
+    "Ocular_Redness__ALL__mean_red",
+    "Tear_Meniscus_Height__ALL__mean_red",
+    "Meibography__LOWER__mean_green",
+    "Meibography__UPPER__mean_green",
+    "Ocular_Redness__ALL__mean_green",
+    "Tear_Meniscus_Height__ALL__mean_green",
+    "Meibography__LOWER__mean_blue",
+    "Meibography__UPPER__mean_blue",
+    "Ocular_Redness__ALL__mean_blue",
+    "Tear_Meniscus_Height__ALL__mean_blue",
+    "Meibography__LOWER__std_intensity",
+    "Meibography__UPPER__std_intensity",
+    "Ocular_Redness__ALL__std_intensity",
+    "Tear_Meniscus_Height__ALL__std_intensity",
+    "Meibography__LOWER__gray_entropy_bits",
+    "Meibography__UPPER__gray_entropy_bits",
+    "Ocular_Redness__ALL__gray_entropy_bits",
+    "Tear_Meniscus_Height__ALL__gray_entropy_bits",
+    "Meibography__LOWER__edge_variance",
+    "Meibography__UPPER__edge_variance",
+    "Ocular_Redness__ALL__edge_variance",
+    "Tear_Meniscus_Height__ALL__edge_variance"
+  ],
+  "models": [
+    "Dummy_baseline",
+    "Logistic_Regression",
+    "Random_Forest",
+    "Gradient_Boosting"
+  ],
+  "metrics_file": "metrics.csv"
+}

@@ -1,0 +1,22 @@
+{
+  "image_files_found": 396,
+  "readable_images": 396,
+  "unreadable_images": 0,
+  "modalities": {
+    "Meibography": 198,
+    "Ocular_Redness": 99,
+    "Tear_Meniscus_Height": 99
+  },
+  "formats": {
+    "BMP": 198,
+    "PNG": 198
+  },
+  "exact_duplicate_groups": 5,
+  "near_duplicate_candidate_pairs": 353,
+  "filename_group_counts": {
+    "DED": 252,
+    "CONTROL": 144
+  },
+  "candidate_participant_ids_detected": 99,
+  "note": "Filename-derived IDs and labels are candidate metadata. Validate them against the dataset documentation and clinical records before joining or training. Image colour, entropy, and edge statistics are exploratory descriptors, not validated diagnostic biomarkers."
+}

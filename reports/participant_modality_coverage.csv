@@ -1,0 +1,4 @@
+modality,image_count,unique_candidate_ids,missing_clinical_ids,unknown_image_ids,unreadable_images,missing_ids,unknown_ids
+Meibography,198,99,0,0,0,,
+Ocular_Redness,99,99,0,0,0,,
+Tear_Meniscus_Height,99,99,0,0,0,,

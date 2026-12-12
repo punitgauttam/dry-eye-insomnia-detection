@@ -1,0 +1,4 @@
+modality_folder,format,mode,image_count,total_size_bytes,median_width,median_height,median_aspect_ratio,unreadable_count
+Meibography,BMP,RGB,198,827238852,1360.0,1024.0,1.328125,0
+Ocular_Redness,PNG,RGB,99,183591096,1360.0,1024.0,1.328125,0
+Tear_Meniscus_Height,PNG,RGB,99,79938141,1360.0,1024.0,1.328125,0

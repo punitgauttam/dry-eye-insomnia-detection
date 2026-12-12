@@ -1,0 +1,13 @@
+{
+  "clinical_participants": 99,
+  "image_files": 396,
+  "readable_images": 396,
+  "mapping_status_counts": {
+    "MATCH": 396
+  },
+  "all_images_match_clinical_group": true,
+  "all_modalities_cover_all_participants": true,
+  "meibography_complete_pairs": 99,
+  "meibography_participants_with_images": 99,
+  "note": "Filename-derived IDs and groups are candidate mappings. Even if all checks pass, verify the repository documentation. Never use filename_group or participant ID as model input features."
+}

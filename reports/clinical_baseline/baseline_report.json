@@ -1,0 +1,78 @@
+{
+  "task": "Binary classification of the supplied DED label",
+  "participants": 99,
+  "class_counts": {
+    "1": 63,
+    "0": 36
+  },
+  "features": [
+    "Blinking_Frequency",
+    "Tear_Meniscus_Height_mm",
+    "Redness_Bulbar_Temporal",
+    "Redness_Bulbar_Nasal",
+    "Redness_Limbal_Temporal",
+    "Redness_Limbal_Nasal",
+    "Tear_Osmolarity_Right",
+    "Tear_Osmolarity_Left"
+  ],
+  "validation": "Stratified 5-fold cross-validation with out-of-fold predictions; preprocessing is fitted within each fold.",
+  "random_state": 42,
+  "metrics": [
+    {
+      "model": "Dummy_baseline",
+      "accuracy": 0.6363636363636364,
+      "balanced_accuracy": 0.5,
+      "precision": 0.6363636363636364,
+      "sensitivity_recall": 1.0,
+      "specificity": 0.0,
+      "f1": 0.7777777777777778,
+      "roc_auc": 0.4794973544973544,
+      "average_precision": 0.6254412254412254,
+      "brier_score": 0.23162395743810477,
+      "true_negative": 0,
+      "false_positive": 36,
+      "false_negative": 0,
+      "true_positive": 63
+    },
+    {
+      "model": "Logistic_Regression",
+      "accuracy": 0.5555555555555556,
+      "balanced_accuracy": 0.5793650793650793,
+      "precision": 0.7209302325581395,
+      "sensitivity_recall": 0.49206349206349204,
+      "specificity": 0.6666666666666666,
+      "f1": 0.5849056603773585,
+      "roc_auc": 0.628747795414462,
+      "average_precision": 0.7406397081740195,
+      "brier_score": 0.2580136519650034,
+      "true_negative": 24,
+      "false_positive": 12,
+      "false_negative": 32,
+      "true_positive": 31
+    },
+    {
+      "model": "Random_Forest",
+      "accuracy": 0.6363636363636364,
+      "balanced_accuracy": 0.6428571428571428,
+      "precision": 0.7647058823529411,
+      "sensitivity_recall": 0.6190476190476191,
+      "specificity": 0.6666666666666666,
+      "f1": 0.6842105263157895,
+      "roc_auc": 0.6887125220458554,
+      "average_precision": 0.8067834151541529,
+      "brier_score": 0.22255214701998427,
+      "true_negative": 24,
+      "false_positive": 12,
+      "false_negative": 24,
+      "true_positive": 39
+    }
+  ],
+  "limitations": [
+    "Only 99 participants are available.",
+    "These estimates have substantial sampling uncertainty.",
+    "Cross-validation is internal validation, not external validation.",
+    "The supplied DED labels require verification against the dataset's clinical diagnostic criteria.",
+    "Potential overlap between diagnostic criteria and predictors must be investigated.",
+    "The model is a research baseline, not a diagnostic device."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "rows": 99,
+  "columns": 24,
+  "target": "DED",
+  "target_counts": {
+    "1": 63,
+    "0": 36
+  },
+  "selected_features": [
+    "Blinking_Frequency",
+    "Tear_Meniscus_Height_mm",
+    "Redness_Bulbar_Temporal",
+    "Redness_Bulbar_Nasal",
+    "Redness_Limbal_Temporal",
+    "Redness_Limbal_Nasal",
+    "Tear_Osmolarity_Right",
+    "Tear_Osmolarity_Left"
+  ],
+  "screen_time_columns_found": [],
+  "missing_values_total": 0,
+  "numeric_feature_count": 8,
+  "warning": "Correlations are exploratory associations, not causal evidence. Feature selection, imputation, and preprocessing must be fitted on training data only. Filename-derived group labels and participant IDs must not be model features."
+}

@@ -1,0 +1,103 @@
+{
+  "original_images_inspected": 396,
+  "participant_table_diagnostics": {
+    "participants": 99,
+    "features": 24,
+    "constant_features": [],
+    "exact_duplicate_pairs": [
+      {
+        "feature_a": "Meibography__LOWER__mean_red",
+        "feature_b": "Meibography__LOWER__mean_green"
+      },
+      {
+        "feature_a": "Meibography__LOWER__mean_red",
+        "feature_b": "Meibography__LOWER__mean_blue"
+      },
+      {
+        "feature_a": "Tear_Meniscus_Height__ALL__mean_red",
+        "feature_b": "Tear_Meniscus_Height__ALL__mean_green"
+      },
+      {
+        "feature_a": "Tear_Meniscus_Height__ALL__mean_red",
+        "feature_b": "Tear_Meniscus_Height__ALL__mean_blue"
+      },
+      {
+        "feature_a": "Meibography__LOWER__mean_green",
+        "feature_b": "Meibography__LOWER__mean_blue"
+      },
+      {
+        "feature_a": "Tear_Meniscus_Height__ALL__mean_green",
+        "feature_b": "Tear_Meniscus_Height__ALL__mean_blue"
+      }
+    ],
+    "high_correlation_pairs": [
+      {
+        "feature_a": "Meibography__LOWER__mean_red",
+        "feature_b": "Meibography__LOWER__mean_green",
+        "pearson_r": 1.0
+      },
+      {
+        "feature_a": "Meibography__LOWER__mean_red",
+        "feature_b": "Meibography__LOWER__mean_blue",
+        "pearson_r": 1.0
+      },
+      {
+        "feature_a": "Meibography__UPPER__mean_red",
+        "feature_b": "Meibography__UPPER__mean_green",
+        "pearson_r": 0.9999950942191631
+      },
+      {
+        "feature_a": "Meibography__UPPER__mean_red",
+        "feature_b": "Meibography__UPPER__mean_blue",
+        "pearson_r": 0.9999952673398034
+      },
+      {
+        "feature_a": "Tear_Meniscus_Height__ALL__mean_red",
+        "feature_b": "Tear_Meniscus_Height__ALL__mean_green",
+        "pearson_r": 1.0
+      },
+      {
+        "feature_a": "Tear_Meniscus_Height__ALL__mean_red",
+        "feature_b": "Tear_Meniscus_Height__ALL__mean_blue",
+        "pearson_r": 1.0
+      },
+      {
+        "feature_a": "Meibography__LOWER__mean_green",
+        "feature_b": "Meibography__LOWER__mean_blue",
+        "pearson_r": 1.0
+      },
+      {
+        "feature_a": "Meibography__UPPER__mean_green",
+        "feature_b": "Meibography__UPPER__mean_blue",
+        "pearson_r": 0.999999998445119
+      },
+      {
+        "feature_a": "Ocular_Redness__ALL__mean_green",
+        "feature_b": "Ocular_Redness__ALL__mean_blue",
+        "pearson_r": 0.9622639477176201
+      },
+      {
+        "feature_a": "Tear_Meniscus_Height__ALL__mean_green",
+        "feature_b": "Tear_Meniscus_Height__ALL__mean_blue",
+        "pearson_r": 1.0
+      },
+      {
+        "feature_a": "Meibography__UPPER__std_intensity",
+        "feature_b": "Meibography__UPPER__gray_entropy_bits",
+        "pearson_r": 0.963374782864283
+      },
+      {
+        "feature_a": "Ocular_Redness__ALL__std_intensity",
+        "feature_b": "Ocular_Redness__ALL__gray_entropy_bits",
+        "pearson_r": 0.9789417378896883
+      }
+    ]
+  },
+  "interpretation": [
+    "RGB equality is a diagnostic observation, not automatically a bug.",
+    "Stored-versus-recomputed differences can reveal feature extraction errors.",
+    "High feature correlation does not by itself prove data leakage.",
+    "Image colour, entropy, and sharpness are exploratory quality descriptors, not validated dry-eye diagnostic biomarkers.",
+    "Verify participant mapping and diagnostic label provenance before modelling."
+  ]
+}

@@ -1,0 +1,1981 @@
+dataset,model,participant_id,y_true,probability_ded,prediction_at_0_5
+All tabular (incl. DEWS II criteria),Dummy_baseline,1,0,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,2,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,3,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,4,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,5,1,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,6,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,7,1,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,8,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,9,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,10,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,11,1,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,12,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,13,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,14,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,15,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,16,1,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,17,0,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,18,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,19,1,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,20,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,21,1,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,22,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,23,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,24,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,25,0,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,26,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,27,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,28,1,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,29,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,30,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,31,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,32,1,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,33,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,34,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,35,1,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,36,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,37,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,38,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,39,1,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,40,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,41,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,42,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,43,1,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,44,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,45,0,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,46,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,47,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,48,0,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,49,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,50,0,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,51,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,52,0,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,53,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,54,1,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,55,1,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,56,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,57,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,58,0,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,59,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,60,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,61,1,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,62,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,63,1,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,64,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,65,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,66,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,67,0,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,68,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,69,0,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,70,0,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,71,0,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,72,0,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,73,1,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,74,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,75,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,76,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,77,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,78,1,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,79,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,80,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,81,1,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,82,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,83,1,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,84,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,85,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,86,1,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,87,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,88,1,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,89,1,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,90,0,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,91,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,92,0,0.6455696202531646,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,93,1,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,94,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,95,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,96,1,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,97,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,98,1,0.6375,1
+All tabular (incl. DEWS II criteria),Dummy_baseline,99,0,0.6329113924050633,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,1,0,0.044388494739293585,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,2,1,0.6419129290344917,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,3,1,0.7809247373432706,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,4,0,0.10154363571259682,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,5,1,0.2678024842260624,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,6,1,0.5303527832482974,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,7,1,0.8511397904262236,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,8,1,0.9822233173778258,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,9,1,0.9970946239804258,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,10,1,0.9736401352668259,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,11,1,0.010382663934711373,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,12,0,0.03546428156557733,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,13,1,1.0,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,14,1,0.9688542922602309,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,15,1,0.08173162515037595,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,16,1,0.6441255749194543,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,17,0,0.002258982856537889,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,18,0,0.018700299770923,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,19,1,0.9867632772445522,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,20,1,0.9893116502394668,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,21,1,0.3092594096732005,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,22,1,0.7275320235131243,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,23,1,0.8249257367885056,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,24,1,0.054572357885027775,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,25,0,0.12242187564265407,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,26,1,0.06459414260195477,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,27,1,0.48153030961966814,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,28,1,0.9821123786874443,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,29,1,0.764341935620294,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,30,1,0.01233126514139571,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,31,1,0.28418051306818887,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,32,1,0.8339373053512833,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,33,0,0.01966538494065923,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,34,0,0.3495133402961007,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,35,1,0.9337842147853043,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,36,1,0.9916269291978845,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,37,1,0.5477231467028207,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,38,1,0.6324560886456787,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,39,1,0.6039603515157848,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,40,0,0.08659208374920647,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,41,0,0.5282939779018816,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,42,1,0.06908108332521017,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,43,1,0.526270416821074,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,44,0,0.8533151061389945,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,45,0,0.8025620726586669,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,46,1,0.40199268026006774,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,47,1,0.551428106199029,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,48,0,0.0017916230769650413,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,49,1,0.8583935822210473,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,50,0,0.12703202587088694,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,51,1,0.9438886174243419,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,52,0,0.46833647461945777,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,53,1,0.6346158475824681,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,54,1,0.41372819788469734,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,55,1,0.5810756432440719,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,56,0,0.4676560927731613,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,57,0,0.9996406667437533,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,58,0,0.0659853240026125,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,59,1,0.988853052524103,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,60,1,0.7307936745811607,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,61,1,0.9954617110248207,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,62,1,0.7298998810307108,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,63,1,0.9746730795222874,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,64,0,0.9256269547892246,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,65,1,0.90716028148463,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,66,1,0.2941023544421811,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,67,0,0.054418026379814605,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,68,0,0.006966085108686342,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,69,0,0.01883759243270721,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,70,0,0.27886487222708223,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,71,0,0.36262909408531363,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,72,0,0.5876610920288105,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,73,1,0.23295694596718175,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,74,0,0.16979693355691383,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,75,1,0.9845201200754793,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,76,0,0.0099234506161825,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,77,1,0.9809737444213666,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,78,1,0.07682560485831154,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,79,0,0.16057962409992244,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,80,1,0.9014539326361244,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,81,1,0.3561150700978337,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,82,0,0.038540828960834446,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,83,1,0.9989243024698425,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,84,0,0.40709258120696024,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,85,1,0.9958483417056341,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,86,1,0.873737591122307,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,87,0,0.02057074898033001,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,88,1,0.654942251581511,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,89,1,0.997618376583622,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,90,0,0.6601974919978881,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,91,0,0.4422888694468534,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,92,0,0.04001495034263088,0
+All tabular (incl. DEWS II criteria),Logistic_Regression,93,1,0.8420846272489148,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,94,1,0.7705557376091914,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,95,1,0.8671297630681309,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,96,1,0.9878768002066832,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,97,0,0.5811068298353868,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,98,1,0.9357017038807405,1
+All tabular (incl. DEWS II criteria),Logistic_Regression,99,0,0.1086797950443917,0
+All tabular (incl. DEWS II criteria),Random_Forest,1,0,0.1286028672739829,0
+All tabular (incl. DEWS II criteria),Random_Forest,2,1,0.5959956358086341,1
+All tabular (incl. DEWS II criteria),Random_Forest,3,1,0.5926241154901964,1
+All tabular (incl. DEWS II criteria),Random_Forest,4,0,0.37513486088504183,0
+All tabular (incl. DEWS II criteria),Random_Forest,5,1,0.33094142265185367,0
+All tabular (incl. DEWS II criteria),Random_Forest,6,1,0.6979503424459498,1
+All tabular (incl. DEWS II criteria),Random_Forest,7,1,0.625670014257335,1
+All tabular (incl. DEWS II criteria),Random_Forest,8,1,0.8761459249494643,1
+All tabular (incl. DEWS II criteria),Random_Forest,9,1,0.7897554384862417,1
+All tabular (incl. DEWS II criteria),Random_Forest,10,1,0.5313164963183844,1
+All tabular (incl. DEWS II criteria),Random_Forest,11,1,0.4171639179344141,0
+All tabular (incl. DEWS II criteria),Random_Forest,12,0,0.1915977610321846,0
+All tabular (incl. DEWS II criteria),Random_Forest,13,1,0.9052487760763669,1
+All tabular (incl. DEWS II criteria),Random_Forest,14,1,0.6272073996563527,1
+All tabular (incl. DEWS II criteria),Random_Forest,15,1,0.38468795314647397,0
+All tabular (incl. DEWS II criteria),Random_Forest,16,1,0.7585610627253788,1
+All tabular (incl. DEWS II criteria),Random_Forest,17,0,0.08341121666980006,0
+All tabular (incl. DEWS II criteria),Random_Forest,18,0,0.3581338728172017,0
+All tabular (incl. DEWS II criteria),Random_Forest,19,1,0.9382690370196521,1
+All tabular (incl. DEWS II criteria),Random_Forest,20,1,0.8759912209882752,1
+All tabular (incl. DEWS II criteria),Random_Forest,21,1,0.5381223398761609,1
+All tabular (incl. DEWS II criteria),Random_Forest,22,1,0.6009981798583897,1
+All tabular (incl. DEWS II criteria),Random_Forest,23,1,0.7411437689263359,1
+All tabular (incl. DEWS II criteria),Random_Forest,24,1,0.5208971219018119,1
+All tabular (incl. DEWS II criteria),Random_Forest,25,0,0.349910707281501,0
+All tabular (incl. DEWS II criteria),Random_Forest,26,1,0.504899934161759,1
+All tabular (incl. DEWS II criteria),Random_Forest,27,1,0.49325760486388287,0
+All tabular (incl. DEWS II criteria),Random_Forest,28,1,0.8832943223051382,1
+All tabular (incl. DEWS II criteria),Random_Forest,29,1,0.8759228145704113,1
+All tabular (incl. DEWS II criteria),Random_Forest,30,1,0.2020888926443333,0
+All tabular (incl. DEWS II criteria),Random_Forest,31,1,0.49437064975554734,0
+All tabular (incl. DEWS II criteria),Random_Forest,32,1,0.8553759174481144,1
+All tabular (incl. DEWS II criteria),Random_Forest,33,0,0.0696528865742501,0
+All tabular (incl. DEWS II criteria),Random_Forest,34,0,0.5274859402061961,1
+All tabular (incl. DEWS II criteria),Random_Forest,35,1,0.7070427843488188,1
+All tabular (incl. DEWS II criteria),Random_Forest,36,1,0.919472650938704,1
+All tabular (incl. DEWS II criteria),Random_Forest,37,1,0.3901547877384749,0
+All tabular (incl. DEWS II criteria),Random_Forest,38,1,0.7112658062143951,1
+All tabular (incl. DEWS II criteria),Random_Forest,39,1,0.8123386789186976,1
+All tabular (incl. DEWS II criteria),Random_Forest,40,0,0.2727128508971238,0
+All tabular (incl. DEWS II criteria),Random_Forest,41,0,0.24106136879134926,0
+All tabular (incl. DEWS II criteria),Random_Forest,42,1,0.6001247840308852,1
+All tabular (incl. DEWS II criteria),Random_Forest,43,1,0.5163457720375182,1
+All tabular (incl. DEWS II criteria),Random_Forest,44,0,0.672876805821869,1
+All tabular (incl. DEWS II criteria),Random_Forest,45,0,0.7894709673879519,1
+All tabular (incl. DEWS II criteria),Random_Forest,46,1,0.8351972783936594,1
+All tabular (incl. DEWS II criteria),Random_Forest,47,1,0.6769419426109271,1
+All tabular (incl. DEWS II criteria),Random_Forest,48,0,0.06095056644866709,0
+All tabular (incl. DEWS II criteria),Random_Forest,49,1,0.7457605710222718,1
+All tabular (incl. DEWS II criteria),Random_Forest,50,0,0.3735428346510054,0
+All tabular (incl. DEWS II criteria),Random_Forest,51,1,0.6583596211418627,1
+All tabular (incl. DEWS II criteria),Random_Forest,52,0,0.25743651490174485,0
+All tabular (incl. DEWS II criteria),Random_Forest,53,1,0.5962208877674374,1
+All tabular (incl. DEWS II criteria),Random_Forest,54,1,0.8105860069434974,1
+All tabular (incl. DEWS II criteria),Random_Forest,55,1,0.6781515397914819,1
+All tabular (incl. DEWS II criteria),Random_Forest,56,0,0.34962383823051,0
+All tabular (incl. DEWS II criteria),Random_Forest,57,0,0.6745305298720823,1
+All tabular (incl. DEWS II criteria),Random_Forest,58,0,0.17575913645375843,0
+All tabular (incl. DEWS II criteria),Random_Forest,59,1,0.9568220503265473,1
+All tabular (incl. DEWS II criteria),Random_Forest,60,1,0.7031562267228391,1
+All tabular (incl. DEWS II criteria),Random_Forest,61,1,0.8565605397045734,1
+All tabular (incl. DEWS II criteria),Random_Forest,62,1,0.6667412566584077,1
+All tabular (incl. DEWS II criteria),Random_Forest,63,1,0.8657030836974513,1
+All tabular (incl. DEWS II criteria),Random_Forest,64,0,0.5656911255589647,1
+All tabular (incl. DEWS II criteria),Random_Forest,65,1,0.7375528265914778,1
+All tabular (incl. DEWS II criteria),Random_Forest,66,1,0.584799003463604,1
+All tabular (incl. DEWS II criteria),Random_Forest,67,0,0.15516657471650153,0
+All tabular (incl. DEWS II criteria),Random_Forest,68,0,0.2994522057034607,0
+All tabular (incl. DEWS II criteria),Random_Forest,69,0,0.19890943287142585,0
+All tabular (incl. DEWS II criteria),Random_Forest,70,0,0.20415039182707334,0
+All tabular (incl. DEWS II criteria),Random_Forest,71,0,0.31402322787961023,0
+All tabular (incl. DEWS II criteria),Random_Forest,72,0,0.5884364529968302,1
+All tabular (incl. DEWS II criteria),Random_Forest,73,1,0.44545613630195113,0
+All tabular (incl. DEWS II criteria),Random_Forest,74,0,0.19946923230810049,0
+All tabular (incl. DEWS II criteria),Random_Forest,75,1,0.880523763979541,1
+All tabular (incl. DEWS II criteria),Random_Forest,76,0,0.10957509081677055,0
+All tabular (incl. DEWS II criteria),Random_Forest,77,1,0.8179074687745665,1
+All tabular (incl. DEWS II criteria),Random_Forest,78,1,0.49324593675193806,0
+All tabular (incl. DEWS II criteria),Random_Forest,79,0,0.2980769924337991,0
+All tabular (incl. DEWS II criteria),Random_Forest,80,1,0.7024620232124325,1
+All tabular (incl. DEWS II criteria),Random_Forest,81,1,0.4738617938456891,0
+All tabular (incl. DEWS II criteria),Random_Forest,82,0,0.3043168828912541,0
+All tabular (incl. DEWS II criteria),Random_Forest,83,1,0.6373476598924911,1
+All tabular (incl. DEWS II criteria),Random_Forest,84,0,0.34292857342643224,0
+All tabular (incl. DEWS II criteria),Random_Forest,85,1,0.7766970957151282,1
+All tabular (incl. DEWS II criteria),Random_Forest,86,1,0.8520593662952093,1
+All tabular (incl. DEWS II criteria),Random_Forest,87,0,0.14694194371386857,0
+All tabular (incl. DEWS II criteria),Random_Forest,88,1,0.5296688549113564,1
+All tabular (incl. DEWS II criteria),Random_Forest,89,1,0.8173171465200466,1
+All tabular (incl. DEWS II criteria),Random_Forest,90,0,0.6821796623962526,1
+All tabular (incl. DEWS II criteria),Random_Forest,91,0,0.3888807129717544,0
+All tabular (incl. DEWS II criteria),Random_Forest,92,0,0.2685179498506155,0
+All tabular (incl. DEWS II criteria),Random_Forest,93,1,0.7631409977308414,1
+All tabular (incl. DEWS II criteria),Random_Forest,94,1,0.8144659019623328,1
+All tabular (incl. DEWS II criteria),Random_Forest,95,1,0.6957834869947426,1
+All tabular (incl. DEWS II criteria),Random_Forest,96,1,0.7957533227033579,1
+All tabular (incl. DEWS II criteria),Random_Forest,97,0,0.42488727408953175,0
+All tabular (incl. DEWS II criteria),Random_Forest,98,1,0.6084260696914965,1
+All tabular (incl. DEWS II criteria),Random_Forest,99,0,0.3596960791020841,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,1,0,0.11917756768496485,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,2,1,0.8723129762685934,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,3,1,0.8705679083754048,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,4,0,0.5259283741061369,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,5,1,0.4603481044350624,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,6,1,0.9033469033137365,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,7,1,0.5914046846168883,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,8,1,0.9564080595421716,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,9,1,0.8347318495680592,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,10,1,0.7587949211094261,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,11,1,0.7291220132219691,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,12,0,0.11786543265912061,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,13,1,0.9541680767762731,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,14,1,0.5965977902126721,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,15,1,0.5228110913616901,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,16,1,0.9244302673464121,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,17,0,0.02104314667841175,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,18,0,0.6065383358003312,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,19,1,0.9468063200545082,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,20,1,0.9666354685812761,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,21,1,0.6178048150050075,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,22,1,0.7522176059023877,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,23,1,0.8932359305081595,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,24,1,0.5218525332466768,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,25,0,0.2396498656060691,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,26,1,0.6605038092103573,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,27,1,0.5910220501292894,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,28,1,0.9414794012118846,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,29,1,0.960798943720349,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,30,1,0.13538066018451383,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,31,1,0.701650491613016,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,32,1,0.9520697981369242,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,33,0,0.04507882296208899,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,34,0,0.610708579960267,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,35,1,0.7267728036760247,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,36,1,0.9541680767762731,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,37,1,0.49513981596557644,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,38,1,0.9033469033137365,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,39,1,0.8948607133529222,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,40,0,0.17581993639742216,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,41,0,0.28709283694933707,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,42,1,0.6714338132190732,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,43,1,0.5958166908830752,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,44,0,0.8478254411423402,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,45,0,0.9311956912626412,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,46,1,0.9327650720026375,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,47,1,0.8268854514463166,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,48,0,0.04189738921950082,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,49,1,0.9246882067428456,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,50,0,0.7291220132219691,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,51,1,0.8268854514463166,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,52,0,0.23561913464497306,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,53,1,0.701650491613016,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,54,1,0.9568662700296385,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,55,1,0.809863307297566,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,56,0,0.3196531301364494,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,57,0,0.9033469033137365,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,58,0,0.1342142060631338,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,59,1,0.960798943720349,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,60,1,0.7261766553522219,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,61,1,0.9589097493631464,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,62,1,0.80057818427378,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,63,1,0.9311956912626412,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,64,0,0.5915021627175978,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,65,1,0.7009978062660088,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,66,1,0.8832896657102225,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,67,0,0.06183291492773366,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,68,0,0.5949242028144138,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,69,0,0.05192720567572442,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,70,0,0.0960893523008147,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,71,0,0.2628856356776603,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,72,0,0.8559203545204657,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,73,1,0.5506566020995256,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,74,0,0.2226284343988129,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,75,1,0.9731312958796641,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,76,0,0.08175783384486868,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,77,1,0.9284022714878651,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,78,1,0.5184560187376186,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,79,0,0.3054164614243306,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,80,1,0.6544600978439886,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,81,1,0.6604583277817293,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,82,0,0.303056386211582,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,83,1,0.821959907479356,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,84,0,0.28709283694933707,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,85,1,0.8932359305081595,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,86,1,0.9196014406073483,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,87,0,0.11909053275802664,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,88,1,0.6734861799805337,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,89,1,0.8066833283255218,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,90,0,0.8834270189348393,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,91,0,0.5136309986891637,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,92,0,0.35532284077933696,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,93,1,0.9244302673464121,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,94,1,0.6315224509847298,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,95,1,0.8007597193100433,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,96,1,0.8846447721221733,1
+All tabular (incl. DEWS II criteria),Gradient_Boosting,97,0,0.4997083165073347,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,98,1,0.40826030525722723,0
+All tabular (incl. DEWS II criteria),Gradient_Boosting,99,0,0.3173689699699961,0
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,1,0,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,2,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,3,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,4,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,5,1,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,6,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,7,1,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,8,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,9,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,10,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,11,1,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,12,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,13,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,14,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,15,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,16,1,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,17,0,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,18,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,19,1,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,20,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,21,1,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,22,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,23,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,24,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,25,0,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,26,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,27,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,28,1,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,29,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,30,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,31,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,32,1,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,33,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,34,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,35,1,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,36,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,37,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,38,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,39,1,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,40,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,41,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,42,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,43,1,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,44,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,45,0,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,46,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,47,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,48,0,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,49,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,50,0,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,51,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,52,0,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,53,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,54,1,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,55,1,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,56,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,57,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,58,0,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,59,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,60,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,61,1,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,62,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,63,1,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,64,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,65,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,66,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,67,0,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,68,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,69,0,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,70,0,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,71,0,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,72,0,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,73,1,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,74,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,75,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,76,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,77,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,78,1,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,79,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,80,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,81,1,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,82,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,83,1,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,84,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,85,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,86,1,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,87,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,88,1,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,89,1,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,90,0,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,91,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,92,0,0.6455696202531646,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,93,1,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,94,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,95,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,96,1,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,97,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,98,1,0.6375,1
+"Symptom scores only (OSDI, DEQ-5)",Dummy_baseline,99,0,0.6329113924050633,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,1,0,0.15946612396292284,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,2,1,0.7667798489532148,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,3,1,0.5520587349834394,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,4,0,0.4027062779642098,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,5,1,0.9364037933514019,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,6,1,0.5696656181015102,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,7,1,0.31468412082793473,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,8,1,0.7354176840760394,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,9,1,0.7360055714628068,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,10,1,0.7597329144284222,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,11,1,0.5612262532142056,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,12,0,0.22550482148762066,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,13,1,0.9494486527224786,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,14,1,0.9344375618175104,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,15,1,0.48654193967790366,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,16,1,0.6626654439468095,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,17,0,0.15946612396292284,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,18,0,0.4490544224819019,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,19,1,0.610200528579688,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,20,1,0.9395253171160068,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,21,1,0.41271399997216046,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,22,1,0.6521585358490215,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,23,1,0.7634328592286354,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,24,1,0.6316028495447985,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,25,0,0.5648904409607701,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,26,1,0.4289796459939153,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,27,1,0.7750604264868655,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,28,1,0.6946680313168034,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,29,1,0.4586606023810435,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,30,1,0.1515073857806551,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,31,1,0.4490544224819019,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,32,1,0.7940408029557156,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,33,0,0.23732654650518212,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,34,0,0.19737415619437904,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,35,1,0.5588792242340906,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,36,1,0.8310659831975964,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,37,1,0.8626620210095753,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,38,1,0.7563620962381756,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,39,1,0.5008979852883382,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,40,0,0.23145895298899344,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,41,0,0.22407998147657088,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,42,1,0.29187770780021194,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,43,1,0.4138853546525236,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,44,0,0.38019717154796795,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,45,0,0.6661213832945078,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,46,1,0.5647532221447661,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,47,1,0.6224823934614343,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,48,0,0.231647228933439,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,49,1,0.5285893916762056,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,50,0,0.8900997102115109,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,51,1,0.6788359716670263,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,52,0,0.2195680139604143,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,53,1,0.4862072444626223,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,54,1,0.5095473817812994,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,55,1,0.6196525647831855,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,56,0,0.4675859026819593,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,57,0,0.9782215588973487,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,58,0,0.12175243468623556,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,59,1,0.7204051129838646,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,60,1,0.33491613432485057,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,61,1,0.9508810228105157,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,62,1,0.44938591169416947,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,63,1,0.610200528579688,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,64,0,0.911485007925313,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,65,1,0.6744596031241606,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,66,1,0.5049929721857914,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,67,0,0.21365948863478135,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,68,0,0.49410829700334197,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,69,0,0.26486014844996925,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,70,0,0.22303880769948825,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,71,0,0.2855928628404334,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,72,0,0.8318581335597678,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,73,1,0.4934138890328011,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,74,0,0.35674455242995223,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,75,1,0.6726341946403961,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,76,0,0.32955379729904005,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,77,1,0.8362327383079559,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,78,1,0.27069737802699373,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,79,0,0.33306947205778337,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,80,1,0.4289796459939153,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,81,1,0.41271399997216046,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,82,0,0.4241709615903936,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,83,1,0.6989231828808622,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,84,0,0.287467823445929,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,85,1,0.8012355796130279,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,86,1,0.48235494806538065,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,87,0,0.23977190247901797,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,88,1,0.37021728526438175,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,89,1,0.9529321842550712,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,90,0,0.7148531129122775,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,91,0,0.250817265649126,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,92,0,0.422344139727213,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,93,1,0.5599337066472926,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,94,1,0.7944298168129085,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,95,1,0.5846667073804446,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,96,1,0.9074861315129096,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,97,0,0.23145895298899344,0
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,98,1,0.6222935962018616,1
+"Symptom scores only (OSDI, DEQ-5)",Logistic_Regression,99,0,0.21846871243340868,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,1,0,0.06284527492967389,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,2,1,0.6698167538894568,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,3,1,0.5910930183195849,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,4,0,0.6305056299825783,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,5,1,0.6454767150928106,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,6,1,0.8353098969516446,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,7,1,0.45780263595947274,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,8,1,0.6294086603200564,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,9,1,0.7435090547753036,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,10,1,0.6586611697516147,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,11,1,0.8261055848065689,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,12,0,0.054224459754510866,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,13,1,0.5649243078804264,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,14,1,0.753688302081896,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,15,1,0.8626608386058787,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,16,1,0.8256714458745751,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,17,0,0.06284527492967389,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,18,0,0.5767966950704417,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,19,1,0.8648621090974112,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,20,1,0.7168976600428815,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,21,1,0.5106534686535387,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,22,1,0.8698469485108103,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,23,1,0.6463067138146572,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,24,1,0.6085941823209964,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,25,0,0.7698680521017222,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,26,1,0.6088488415433866,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,27,1,0.8367339237713792,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,28,1,0.8901915111301194,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,29,1,0.8264174084024399,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,30,1,0.4527555695238932,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,31,1,0.5767966950704417,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,32,1,0.8680977622846291,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,33,0,0.0924676034411878,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,34,0,0.021354704348512398,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,35,1,0.54851724507891,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,36,1,0.6564637328761039,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,37,1,0.8165955330254848,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,38,1,0.7389853325915662,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,39,1,0.8009256600884364,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,40,0,0.019028623022431072,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,41,0,0.04366085981663563,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,42,1,0.3774019884490712,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,43,1,0.5468101151563357,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,44,0,0.32712746684050714,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,45,0,0.8698159709651478,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,46,1,0.8873227707845149,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,47,1,0.8233128740039714,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,48,0,0.025299695257579895,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,49,1,0.8619411796208615,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,50,0,0.9093710227117555,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,51,1,0.7425181835773138,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,52,0,0.05483445010634906,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,53,1,0.6027168609317238,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,54,1,0.7970780247488656,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,55,1,0.7439874345874865,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,56,0,0.583519509358138,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,57,0,0.7641289918651846,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,58,0,0.027859672391019146,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,59,1,0.7792782348803569,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,60,1,0.35421353854042,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,61,1,0.6705608869609538,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,62,1,0.6987599476304744,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,63,1,0.8648621090974112,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,64,0,0.7905064900929794,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,65,1,0.8365108194006621,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,66,1,0.8639011267906685,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,67,0,0.02995832646026144,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,68,0,0.8516058324520932,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,69,0,0.04529339531397345,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,70,0,0.01914557634394591,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,71,0,0.1308263474471914,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,72,0,0.7177192112498316,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,73,1,0.5226020087794575,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,74,0,0.17303216665943122,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,75,1,0.7975237662308768,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,76,0,0.05252440454465175,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,77,1,0.6769318307413511,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,78,1,0.43759472418886747,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,79,0,0.22760768784046206,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,80,1,0.6088488415433866,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,81,1,0.5106534686535387,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,82,0,0.36907594299386814,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,83,1,0.8609049360828789,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,84,0,0.14499445467637237,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,85,1,0.7293994861585941,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,86,1,0.8567215728090017,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,87,0,0.04424247605193895,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,88,1,0.5879217602640001,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,89,1,0.6466827355322406,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,90,0,0.8039031571439588,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,91,0,0.0751754958913897,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,92,0,0.6150806070517991,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,93,1,0.8938689865437355,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,94,1,0.6691167923598236,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,95,1,0.841134634307988,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,96,1,0.5649243078804264,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,97,0,0.019028623022431072,0
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,98,1,0.5622128159534721,1
+"Symptom scores only (OSDI, DEQ-5)",Random_Forest,99,0,0.04799824805771095,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,1,0,0.11180165596122899,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,2,1,0.8666901142619624,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,3,1,0.6277004878062251,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,4,0,0.6564912143777248,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,5,1,0.8245218057193335,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,6,1,0.8905961452803448,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,7,1,0.48335735091713394,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,8,1,0.8905961452803448,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,9,1,0.8822329760152492,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,10,1,0.8666901142619624,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,11,1,0.9187523061782671,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,12,0,0.15816588514666444,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,13,1,0.7429441163403261,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,14,1,0.29707836667904053,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,15,1,0.8956670986482418,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,16,1,0.924523639094193,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,17,0,0.11180165596122899,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,18,0,0.623386115407576,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,19,1,0.924523639094193,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,20,1,0.8993325027707179,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,21,1,0.5324604346940415,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,22,1,0.9101249901676804,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,23,1,0.8905961452803448,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,24,1,0.6107182707830824,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,25,0,0.7760664506344214,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,26,1,0.6385255924619989,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,27,1,0.8993325027707179,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,28,1,0.924523639094193,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,29,1,0.8956670986482418,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,30,1,0.3214016361415242,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,31,1,0.623386115407576,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,32,1,0.9245112877619941,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,33,0,0.16984131677778674,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,34,0,0.1184091331807563,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,35,1,0.549368160507582,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,36,1,0.8666901142619624,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,37,1,0.8965415769602358,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,38,1,0.8965415769602358,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,39,1,0.9187523061782671,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,40,0,0.1184091331807563,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,41,0,0.16984131677778674,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,42,1,0.38086977489646967,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,43,1,0.5864050151546011,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,44,0,0.3279262914323951,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,45,0,0.924523639094193,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,46,1,0.8939451481436438,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,47,1,0.8939451481436438,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,48,0,0.10498849355885047,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,49,1,0.8974696758203797,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,50,0,0.9245112877619941,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,51,1,0.8666901142619624,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,52,0,0.11180165596122899,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,53,1,0.623386115407576,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,54,1,0.9187523061782671,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,55,1,0.7760664506344214,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,56,0,0.623386115407576,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,57,0,0.8584616361953373,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,58,0,0.10498849355885047,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,59,1,0.9013674746293032,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,60,1,0.38086977489646967,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,61,1,0.7760247782365405,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,62,1,0.7361345339881431,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,63,1,0.924523639094193,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,64,0,0.8993325027707179,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,65,1,0.8993325027707179,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,66,1,0.8974696758203797,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,67,0,0.10498849355885047,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,68,0,0.8939451481436438,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,69,0,0.10498849355885047,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,70,0,0.11180165596122899,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,71,0,0.1823342553190878,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,72,0,0.8245218057193335,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,73,1,0.5864050151546011,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,74,0,0.3500190909896097,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,75,1,0.8853489365217826,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,76,0,0.15816588514666444,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,77,1,0.8666901142619624,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,78,1,0.48335735091713394,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,79,0,0.27833138889868775,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,80,1,0.6385255924619989,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,81,1,0.5324604346940415,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,82,0,0.37958196383156423,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,83,1,0.924523639094193,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,84,0,0.18479499736191893,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,85,1,0.8965415769602358,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,86,1,0.9187523061782671,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,87,0,0.15816588514666444,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,88,1,0.5584496176227204,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,89,1,0.8245218057193335,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,90,0,0.9187523061782671,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,91,0,0.16984131677778674,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,92,0,0.7293835584369164,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,93,1,0.924523639094193,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,94,1,0.8666901142619624,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,95,1,0.8822329760152492,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,96,1,0.7429441163403261,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,97,0,0.1184091331807563,0
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,98,1,0.549368160507582,1
+"Symptom scores only (OSDI, DEQ-5)",Gradient_Boosting,99,0,0.15816588514666444,0
+Clinical-8 baseline (used by the app),Dummy_baseline,1,0,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,2,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,3,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,4,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,5,1,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,6,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,7,1,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,8,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,9,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,10,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,11,1,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,12,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,13,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,14,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,15,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,16,1,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,17,0,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,18,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,19,1,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,20,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,21,1,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,22,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,23,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,24,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,25,0,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,26,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,27,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,28,1,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,29,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,30,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,31,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,32,1,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,33,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,34,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,35,1,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,36,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,37,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,38,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,39,1,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,40,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,41,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,42,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,43,1,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,44,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,45,0,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,46,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,47,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,48,0,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,49,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,50,0,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,51,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,52,0,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,53,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,54,1,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,55,1,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,56,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,57,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,58,0,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,59,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,60,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,61,1,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,62,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,63,1,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,64,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,65,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,66,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,67,0,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,68,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,69,0,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,70,0,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,71,0,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,72,0,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,73,1,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,74,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,75,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,76,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,77,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,78,1,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,79,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,80,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,81,1,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,82,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,83,1,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,84,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,85,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,86,1,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,87,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,88,1,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,89,1,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,90,0,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,91,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,92,0,0.6455696202531646,1
+Clinical-8 baseline (used by the app),Dummy_baseline,93,1,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,94,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,95,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,96,1,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,97,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Dummy_baseline,98,1,0.6375,1
+Clinical-8 baseline (used by the app),Dummy_baseline,99,0,0.6329113924050633,1
+Clinical-8 baseline (used by the app),Logistic_Regression,1,0,0.4312177244623382,0
+Clinical-8 baseline (used by the app),Logistic_Regression,2,1,0.455149191152812,0
+Clinical-8 baseline (used by the app),Logistic_Regression,3,1,0.45934515562249356,0
+Clinical-8 baseline (used by the app),Logistic_Regression,4,0,0.303364814804843,0
+Clinical-8 baseline (used by the app),Logistic_Regression,5,1,0.147065214303817,0
+Clinical-8 baseline (used by the app),Logistic_Regression,6,1,0.45966153813759103,0
+Clinical-8 baseline (used by the app),Logistic_Regression,7,1,0.8432901242926107,1
+Clinical-8 baseline (used by the app),Logistic_Regression,8,1,0.9197397795524687,1
+Clinical-8 baseline (used by the app),Logistic_Regression,9,1,0.7128922768390568,1
+Clinical-8 baseline (used by the app),Logistic_Regression,10,1,0.3425215262044571,0
+Clinical-8 baseline (used by the app),Logistic_Regression,11,1,0.3383434292199604,0
+Clinical-8 baseline (used by the app),Logistic_Regression,12,0,0.32071989392413114,0
+Clinical-8 baseline (used by the app),Logistic_Regression,13,1,0.9587189420262336,1
+Clinical-8 baseline (used by the app),Logistic_Regression,14,1,0.49235442663285733,0
+Clinical-8 baseline (used by the app),Logistic_Regression,15,1,0.5119179791644413,1
+Clinical-8 baseline (used by the app),Logistic_Regression,16,1,0.34840231121402654,0
+Clinical-8 baseline (used by the app),Logistic_Regression,17,0,0.09064076943671039,0
+Clinical-8 baseline (used by the app),Logistic_Regression,18,0,0.13141998765205642,0
+Clinical-8 baseline (used by the app),Logistic_Regression,19,1,0.7437708806965542,1
+Clinical-8 baseline (used by the app),Logistic_Regression,20,1,0.47905854200782944,0
+Clinical-8 baseline (used by the app),Logistic_Regression,21,1,0.5320949883958289,1
+Clinical-8 baseline (used by the app),Logistic_Regression,22,1,0.578717474922374,1
+Clinical-8 baseline (used by the app),Logistic_Regression,23,1,0.22694634794238666,0
+Clinical-8 baseline (used by the app),Logistic_Regression,24,1,0.4850498592822885,0
+Clinical-8 baseline (used by the app),Logistic_Regression,25,0,0.1344413020574991,0
+Clinical-8 baseline (used by the app),Logistic_Regression,26,1,0.03148871321283486,0
+Clinical-8 baseline (used by the app),Logistic_Regression,27,1,0.47473584228625415,0
+Clinical-8 baseline (used by the app),Logistic_Regression,28,1,0.6628877918768752,1
+Clinical-8 baseline (used by the app),Logistic_Regression,29,1,0.9529971804680598,1
+Clinical-8 baseline (used by the app),Logistic_Regression,30,1,0.40768258620519826,0
+Clinical-8 baseline (used by the app),Logistic_Regression,31,1,0.13489667174446282,0
+Clinical-8 baseline (used by the app),Logistic_Regression,32,1,0.3377710842550058,0
+Clinical-8 baseline (used by the app),Logistic_Regression,33,0,0.3428357160362908,0
+Clinical-8 baseline (used by the app),Logistic_Regression,34,0,0.7721495720195498,1
+Clinical-8 baseline (used by the app),Logistic_Regression,35,1,0.7232425020504574,1
+Clinical-8 baseline (used by the app),Logistic_Regression,36,1,0.7541990671527168,1
+Clinical-8 baseline (used by the app),Logistic_Regression,37,1,0.18784579524655498,0
+Clinical-8 baseline (used by the app),Logistic_Regression,38,1,0.48070131762437385,0
+Clinical-8 baseline (used by the app),Logistic_Regression,39,1,0.619906644811514,1
+Clinical-8 baseline (used by the app),Logistic_Regression,40,0,0.1394303269525393,0
+Clinical-8 baseline (used by the app),Logistic_Regression,41,0,0.4934055777749929,0
+Clinical-8 baseline (used by the app),Logistic_Regression,42,1,0.11830494251640003,0
+Clinical-8 baseline (used by the app),Logistic_Regression,43,1,0.4167770599782407,0
+Clinical-8 baseline (used by the app),Logistic_Regression,44,0,0.8315914351950213,1
+Clinical-8 baseline (used by the app),Logistic_Regression,45,0,0.3206003893569783,0
+Clinical-8 baseline (used by the app),Logistic_Regression,46,1,0.6081910361250528,1
+Clinical-8 baseline (used by the app),Logistic_Regression,47,1,0.5629516514521742,1
+Clinical-8 baseline (used by the app),Logistic_Regression,48,0,0.20939335197327336,0
+Clinical-8 baseline (used by the app),Logistic_Regression,49,1,0.3326395674084523,0
+Clinical-8 baseline (used by the app),Logistic_Regression,50,0,0.3023746643362873,0
+Clinical-8 baseline (used by the app),Logistic_Regression,51,1,0.6689258364178982,1
+Clinical-8 baseline (used by the app),Logistic_Regression,52,0,0.5264787634944019,1
+Clinical-8 baseline (used by the app),Logistic_Regression,53,1,0.4982646163142997,0
+Clinical-8 baseline (used by the app),Logistic_Regression,54,1,0.40369110788745477,0
+Clinical-8 baseline (used by the app),Logistic_Regression,55,1,0.43874446986682436,0
+Clinical-8 baseline (used by the app),Logistic_Regression,56,0,0.7494844237247147,1
+Clinical-8 baseline (used by the app),Logistic_Regression,57,0,0.927793816751747,1
+Clinical-8 baseline (used by the app),Logistic_Regression,58,0,0.3106311377796308,0
+Clinical-8 baseline (used by the app),Logistic_Regression,59,1,0.9025159221648501,1
+Clinical-8 baseline (used by the app),Logistic_Regression,60,1,0.7395533268951228,1
+Clinical-8 baseline (used by the app),Logistic_Regression,61,1,0.5095665213966475,1
+Clinical-8 baseline (used by the app),Logistic_Regression,62,1,0.3836183420998455,0
+Clinical-8 baseline (used by the app),Logistic_Regression,63,1,0.42291048510202306,0
+Clinical-8 baseline (used by the app),Logistic_Regression,64,0,0.3844949345456503,0
+Clinical-8 baseline (used by the app),Logistic_Regression,65,1,0.8633927251571213,1
+Clinical-8 baseline (used by the app),Logistic_Regression,66,1,0.10318829491626791,0
+Clinical-8 baseline (used by the app),Logistic_Regression,67,0,0.5548060813796294,1
+Clinical-8 baseline (used by the app),Logistic_Regression,68,0,0.4226072509935646,0
+Clinical-8 baseline (used by the app),Logistic_Regression,69,0,0.6285358295663013,1
+Clinical-8 baseline (used by the app),Logistic_Regression,70,0,0.46521195139905974,0
+Clinical-8 baseline (used by the app),Logistic_Regression,71,0,0.6048793979488899,1
+Clinical-8 baseline (used by the app),Logistic_Regression,72,0,0.5455217754508389,1
+Clinical-8 baseline (used by the app),Logistic_Regression,73,1,0.39907611930476894,0
+Clinical-8 baseline (used by the app),Logistic_Regression,74,0,0.2627944032329693,0
+Clinical-8 baseline (used by the app),Logistic_Regression,75,1,0.8408726817556322,1
+Clinical-8 baseline (used by the app),Logistic_Regression,76,0,0.31077219409767287,0
+Clinical-8 baseline (used by the app),Logistic_Regression,77,1,0.4315298958176732,0
+Clinical-8 baseline (used by the app),Logistic_Regression,78,1,0.6118743755056115,1
+Clinical-8 baseline (used by the app),Logistic_Regression,79,0,0.3803493124251201,0
+Clinical-8 baseline (used by the app),Logistic_Regression,80,1,0.966023405859352,1
+Clinical-8 baseline (used by the app),Logistic_Regression,81,1,0.42540359023990204,0
+Clinical-8 baseline (used by the app),Logistic_Regression,82,0,0.43182191940872816,0
+Clinical-8 baseline (used by the app),Logistic_Regression,83,1,0.5170515861400209,1
+Clinical-8 baseline (used by the app),Logistic_Regression,84,0,0.4254704849180096,0
+Clinical-8 baseline (used by the app),Logistic_Regression,85,1,0.9001412334385195,1
+Clinical-8 baseline (used by the app),Logistic_Regression,86,1,0.8401500119955513,1
+Clinical-8 baseline (used by the app),Logistic_Regression,87,0,0.21207986190045758,0
+Clinical-8 baseline (used by the app),Logistic_Regression,88,1,0.6063189743687794,1
+Clinical-8 baseline (used by the app),Logistic_Regression,89,1,0.45397190631299617,0
+Clinical-8 baseline (used by the app),Logistic_Regression,90,0,0.34652537726127947,0
+Clinical-8 baseline (used by the app),Logistic_Regression,91,0,0.7797162128578079,1
+Clinical-8 baseline (used by the app),Logistic_Regression,92,0,0.4926023319097002,0
+Clinical-8 baseline (used by the app),Logistic_Regression,93,1,0.5134867310388769,1
+Clinical-8 baseline (used by the app),Logistic_Regression,94,1,0.6998168502163656,1
+Clinical-8 baseline (used by the app),Logistic_Regression,95,1,0.6849794851296753,1
+Clinical-8 baseline (used by the app),Logistic_Regression,96,1,0.711987190303372,1
+Clinical-8 baseline (used by the app),Logistic_Regression,97,0,0.828025530472295,1
+Clinical-8 baseline (used by the app),Logistic_Regression,98,1,0.47774482794369627,0
+Clinical-8 baseline (used by the app),Logistic_Regression,99,0,0.6715752623102732,1
+Clinical-8 baseline (used by the app),Random_Forest,1,0,0.49894749138208755,0
+Clinical-8 baseline (used by the app),Random_Forest,2,1,0.6312700535035342,1
+Clinical-8 baseline (used by the app),Random_Forest,3,1,0.455729278639343,0
+Clinical-8 baseline (used by the app),Random_Forest,4,0,0.3122905998630768,0
+Clinical-8 baseline (used by the app),Random_Forest,5,1,0.2814906027563798,0
+Clinical-8 baseline (used by the app),Random_Forest,6,1,0.5322025943706874,1
+Clinical-8 baseline (used by the app),Random_Forest,7,1,0.784524536067046,1
+Clinical-8 baseline (used by the app),Random_Forest,8,1,0.7816765992122056,1
+Clinical-8 baseline (used by the app),Random_Forest,9,1,0.752094674544055,1
+Clinical-8 baseline (used by the app),Random_Forest,10,1,0.3106162325091024,0
+Clinical-8 baseline (used by the app),Random_Forest,11,1,0.4321743566988165,0
+Clinical-8 baseline (used by the app),Random_Forest,12,0,0.3984254602603157,0
+Clinical-8 baseline (used by the app),Random_Forest,13,1,0.7927874685546369,1
+Clinical-8 baseline (used by the app),Random_Forest,14,1,0.5575352005358258,1
+Clinical-8 baseline (used by the app),Random_Forest,15,1,0.5168731664676085,1
+Clinical-8 baseline (used by the app),Random_Forest,16,1,0.46673646487968007,0
+Clinical-8 baseline (used by the app),Random_Forest,17,0,0.21768791559903178,0
+Clinical-8 baseline (used by the app),Random_Forest,18,0,0.199837268616187,0
+Clinical-8 baseline (used by the app),Random_Forest,19,1,0.8161990947282319,1
+Clinical-8 baseline (used by the app),Random_Forest,20,1,0.6561697904105139,1
+Clinical-8 baseline (used by the app),Random_Forest,21,1,0.5211939102240206,1
+Clinical-8 baseline (used by the app),Random_Forest,22,1,0.4523709083485248,0
+Clinical-8 baseline (used by the app),Random_Forest,23,1,0.406812101812089,0
+Clinical-8 baseline (used by the app),Random_Forest,24,1,0.509883812713977,1
+Clinical-8 baseline (used by the app),Random_Forest,25,0,0.28867712242082066,0
+Clinical-8 baseline (used by the app),Random_Forest,26,1,0.38175685755626587,0
+Clinical-8 baseline (used by the app),Random_Forest,27,1,0.44926972170511004,0
+Clinical-8 baseline (used by the app),Random_Forest,28,1,0.7121835456779799,1
+Clinical-8 baseline (used by the app),Random_Forest,29,1,0.8092133675586162,1
+Clinical-8 baseline (used by the app),Random_Forest,30,1,0.4082449449472224,0
+Clinical-8 baseline (used by the app),Random_Forest,31,1,0.2525998152729227,0
+Clinical-8 baseline (used by the app),Random_Forest,32,1,0.6746942945876004,1
+Clinical-8 baseline (used by the app),Random_Forest,33,0,0.3445255024612101,0
+Clinical-8 baseline (used by the app),Random_Forest,34,0,0.7457119202299681,1
+Clinical-8 baseline (used by the app),Random_Forest,35,1,0.7446403199493425,1
+Clinical-8 baseline (used by the app),Random_Forest,36,1,0.7694237902338841,1
+Clinical-8 baseline (used by the app),Random_Forest,37,1,0.2709192476209296,0
+Clinical-8 baseline (used by the app),Random_Forest,38,1,0.5409037898263943,1
+Clinical-8 baseline (used by the app),Random_Forest,39,1,0.7059950452676796,1
+Clinical-8 baseline (used by the app),Random_Forest,40,0,0.4492680096138353,0
+Clinical-8 baseline (used by the app),Random_Forest,41,0,0.4513555226041503,0
+Clinical-8 baseline (used by the app),Random_Forest,42,1,0.42086993809815726,0
+Clinical-8 baseline (used by the app),Random_Forest,43,1,0.5403106345192857,1
+Clinical-8 baseline (used by the app),Random_Forest,44,0,0.674896089722468,1
+Clinical-8 baseline (used by the app),Random_Forest,45,0,0.47973577162428804,0
+Clinical-8 baseline (used by the app),Random_Forest,46,1,0.6636477162281291,1
+Clinical-8 baseline (used by the app),Random_Forest,47,1,0.5496210809013401,1
+Clinical-8 baseline (used by the app),Random_Forest,48,0,0.26493210322694777,0
+Clinical-8 baseline (used by the app),Random_Forest,49,1,0.5041825344174046,1
+Clinical-8 baseline (used by the app),Random_Forest,50,0,0.31620696090645756,0
+Clinical-8 baseline (used by the app),Random_Forest,51,1,0.44853657844199235,0
+Clinical-8 baseline (used by the app),Random_Forest,52,0,0.4965884147815537,0
+Clinical-8 baseline (used by the app),Random_Forest,53,1,0.3065014608412816,0
+Clinical-8 baseline (used by the app),Random_Forest,54,1,0.5045007040436154,1
+Clinical-8 baseline (used by the app),Random_Forest,55,1,0.5481941170371616,1
+Clinical-8 baseline (used by the app),Random_Forest,56,0,0.6816429020979432,1
+Clinical-8 baseline (used by the app),Random_Forest,57,0,0.5802500003501496,1
+Clinical-8 baseline (used by the app),Random_Forest,58,0,0.3093847123032599,0
+Clinical-8 baseline (used by the app),Random_Forest,59,1,0.8995202784120224,1
+Clinical-8 baseline (used by the app),Random_Forest,60,1,0.7724123064119575,1
+Clinical-8 baseline (used by the app),Random_Forest,61,1,0.6652923686537754,1
+Clinical-8 baseline (used by the app),Random_Forest,62,1,0.4009821863716477,0
+Clinical-8 baseline (used by the app),Random_Forest,63,1,0.47102244765970785,0
+Clinical-8 baseline (used by the app),Random_Forest,64,0,0.35515465961145837,0
+Clinical-8 baseline (used by the app),Random_Forest,65,1,0.8191593408695694,1
+Clinical-8 baseline (used by the app),Random_Forest,66,1,0.2288047521782602,0
+Clinical-8 baseline (used by the app),Random_Forest,67,0,0.46412480851846427,0
+Clinical-8 baseline (used by the app),Random_Forest,68,0,0.36097250208980647,0
+Clinical-8 baseline (used by the app),Random_Forest,69,0,0.693648136609373,1
+Clinical-8 baseline (used by the app),Random_Forest,70,0,0.39564972218263983,0
+Clinical-8 baseline (used by the app),Random_Forest,71,0,0.5212564648103953,1
+Clinical-8 baseline (used by the app),Random_Forest,72,0,0.5277910148529262,1
+Clinical-8 baseline (used by the app),Random_Forest,73,1,0.4093048961655588,0
+Clinical-8 baseline (used by the app),Random_Forest,74,0,0.2637525854302544,0
+Clinical-8 baseline (used by the app),Random_Forest,75,1,0.7474855480753043,1
+Clinical-8 baseline (used by the app),Random_Forest,76,0,0.2716983607089476,0
+Clinical-8 baseline (used by the app),Random_Forest,77,1,0.49652918420541936,0
+Clinical-8 baseline (used by the app),Random_Forest,78,1,0.6387891836646058,1
+Clinical-8 baseline (used by the app),Random_Forest,79,0,0.5159681597261807,1
+Clinical-8 baseline (used by the app),Random_Forest,80,1,0.7772076231471696,1
+Clinical-8 baseline (used by the app),Random_Forest,81,1,0.44487586896940645,0
+Clinical-8 baseline (used by the app),Random_Forest,82,0,0.48833136088645196,0
+Clinical-8 baseline (used by the app),Random_Forest,83,1,0.280810310106009,0
+Clinical-8 baseline (used by the app),Random_Forest,84,0,0.5093906829409709,1
+Clinical-8 baseline (used by the app),Random_Forest,85,1,0.5535557806638922,1
+Clinical-8 baseline (used by the app),Random_Forest,86,1,0.7361313433317536,1
+Clinical-8 baseline (used by the app),Random_Forest,87,0,0.43104821705485163,0
+Clinical-8 baseline (used by the app),Random_Forest,88,1,0.5511429956523208,1
+Clinical-8 baseline (used by the app),Random_Forest,89,1,0.5830960405651664,1
+Clinical-8 baseline (used by the app),Random_Forest,90,0,0.2996482320610576,0
+Clinical-8 baseline (used by the app),Random_Forest,91,0,0.7098396747914928,1
+Clinical-8 baseline (used by the app),Random_Forest,92,0,0.39228921671028755,0
+Clinical-8 baseline (used by the app),Random_Forest,93,1,0.4909528957528993,0
+Clinical-8 baseline (used by the app),Random_Forest,94,1,0.7104737122040519,1
+Clinical-8 baseline (used by the app),Random_Forest,95,1,0.5579974627302449,1
+Clinical-8 baseline (used by the app),Random_Forest,96,1,0.7333456353188066,1
+Clinical-8 baseline (used by the app),Random_Forest,97,0,0.6057811228855942,1
+Clinical-8 baseline (used by the app),Random_Forest,98,1,0.4881610876824606,0
+Clinical-8 baseline (used by the app),Random_Forest,99,0,0.7225124577877496,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,1,0,0.6500891617932979,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,2,1,0.812279782043337,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,3,1,0.5836777933529784,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,4,0,0.3664060110228046,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,5,1,0.3563466911728498,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,6,1,0.4003828006086662,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,7,1,0.8426197867002841,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,8,1,0.9279765362312462,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,9,1,0.7959849326057872,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,10,1,0.5070846056429759,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,11,1,0.4977838255228809,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,12,0,0.4068820012534912,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,13,1,0.8749483060210919,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,14,1,0.5356665576594632,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,15,1,0.4489552017702143,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,16,1,0.6500891617932979,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,17,0,0.2095925866906269,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,18,0,0.1650163816867101,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,19,1,0.8954888938715414,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,20,1,0.7079516314825559,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,21,1,0.6494839253396217,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,22,1,0.6553186779446538,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,23,1,0.6079632772590726,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,24,1,0.6794228831598478,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,25,0,0.06368940622552006,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,26,1,0.5829622550981483,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,27,1,0.5836777933529784,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,28,1,0.802930545722963,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,29,1,0.9467635884994036,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,30,1,0.6079632772590726,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,31,1,0.4606635090306427,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,32,1,0.8579967196702851,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,33,0,0.3695658088477558,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,34,0,0.8170972833461114,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,35,1,0.9237456400821284,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,36,1,0.8219044432783019,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,37,1,0.42884502912746514,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,38,1,0.6830763859419249,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,39,1,0.8260394668470505,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,40,0,0.4505844191298274,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,41,0,0.6460554532368514,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,42,1,0.5594389980709329,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,43,1,0.6052623073436281,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,44,0,0.886168688957155,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,45,0,0.6500891617932979,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,46,1,0.8219044432783019,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,47,1,0.6794944526808714,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,48,0,0.34148854247914123,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,49,1,0.7238017494515285,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,50,0,0.40469370187397224,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,51,1,0.5652723104460357,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,52,0,0.6500891617932979,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,53,1,0.24243461796262714,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,54,1,0.6494839253396217,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,55,1,0.7242649496815708,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,56,0,0.6830763859419249,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,57,0,0.6830763859419249,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,58,0,0.5112483014442829,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,59,1,0.9332479838371511,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,60,1,0.8704679510982852,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,61,1,0.7650796249124783,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,62,1,0.6079632772590726,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,63,1,0.6500891617932979,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,64,0,0.3664060110228046,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,65,1,0.8614230934926725,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,66,1,0.3096193485772172,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,67,0,0.5112483014442829,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,68,0,0.49331701369054837,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,69,0,0.6628444420685468,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,70,0,0.44088555164704957,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,71,0,0.7164294808542319,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,72,0,0.6500891617932979,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,73,1,0.6039812541129802,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,74,0,0.223196463252463,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,75,1,0.9253561844659477,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,76,0,0.3738827809464903,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,77,1,0.6794944526808714,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,78,1,0.6628444420685468,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,79,0,0.4505844191298274,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,80,1,0.8939531204652255,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,81,1,0.6494839253396217,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,82,0,0.6794944526808714,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,83,1,0.33702077334150227,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,84,0,0.6079632772590726,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,85,1,0.7004119034678554,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,86,1,0.9091654597246187,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,87,0,0.31718229835043676,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,88,1,0.7242649496815708,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,89,1,0.4602553565572991,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,90,0,0.5596374268271547,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,91,0,0.9279765362312462,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,92,0,0.40469370187397224,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,93,1,0.6500891617932979,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,94,1,0.716071083895001,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,95,1,0.72631986100984,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,96,1,0.812279782043337,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,97,0,0.8326721110945741,1
+Clinical-8 baseline (used by the app),Gradient_Boosting,98,1,0.4833636051977262,0
+Clinical-8 baseline (used by the app),Gradient_Boosting,99,0,0.8219044432783019,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,1,0,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,2,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,3,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,4,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,5,1,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,6,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,7,1,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,8,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,9,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,10,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,11,1,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,12,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,13,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,14,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,15,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,16,1,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,17,0,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,18,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,19,1,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,20,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,21,1,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,22,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,23,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,24,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,25,0,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,26,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,27,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,28,1,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,29,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,30,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,31,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,32,1,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,33,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,34,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,35,1,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,36,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,37,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,38,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,39,1,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,40,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,41,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,42,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,43,1,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,44,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,45,0,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,46,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,47,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,48,0,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,49,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,50,0,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,51,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,52,0,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,53,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,54,1,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,55,1,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,56,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,57,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,58,0,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,59,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,60,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,61,1,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,62,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,63,1,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,64,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,65,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,66,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,67,0,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,68,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,69,0,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,70,0,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,71,0,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,72,0,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,73,1,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,74,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,75,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,76,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,77,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,78,1,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,79,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,80,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,81,1,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,82,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,83,1,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,84,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,85,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,86,1,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,87,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,88,1,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,89,1,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,90,0,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,91,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,92,0,0.6455696202531646,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,93,1,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,94,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,95,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,96,1,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,97,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,98,1,0.6375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Dummy_baseline,99,0,0.6329113924050633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,1,0,0.2332317125112927,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,2,1,0.5170449477143066,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,3,1,0.827239264197527,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,4,0,0.6321462478163511,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,5,1,0.41498586715350283,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,6,1,0.7507001933273799,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,7,1,0.9149253680907086,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,8,1,0.8014125300163432,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,9,1,0.5238562505883922,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,10,1,0.1865436745240454,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,11,1,0.03318908969384453,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,12,0,0.24740545940776676,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,13,1,0.9897607586842423,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,14,1,0.4679531934170952,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,15,1,0.2921553862951773,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,16,1,0.5688537955101624,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,17,0,0.2086097253635841,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,18,0,0.020979296571107444,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,19,1,0.886922524193183,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,20,1,0.6653241801467416,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,21,1,0.6929187697279725,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,22,1,0.7544155425808684,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,23,1,0.6605153679892339,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,24,1,0.16292492043391948,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,25,0,0.1926952635910909,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,26,1,0.5055843473738638,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,27,1,0.5984186480925847,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,28,1,0.7584152377472819,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,29,1,0.4747555220060665,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,30,1,0.11012919866040687,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,31,1,0.1589636401848187,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,32,1,0.2678604667939025,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,33,0,0.1309916859736548,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,34,0,0.9287570825735023,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,35,1,0.7717373460784882,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,36,1,0.9339675454879389,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,37,1,0.5472415706655788,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,38,1,0.12298512014127576,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,39,1,0.4106147306363545,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,40,0,0.07244843882645141,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,41,0,0.6358168398842663,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,42,1,0.2868454718117788,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,43,1,0.3335076959711726,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,44,0,0.3835849261116378,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,45,0,0.4650071388952842,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,46,1,0.31718396172956653,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,47,1,0.5339442617920901,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,48,0,0.021480733849113854,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,49,1,0.6440080241960375,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,50,0,0.07399037622266157,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,51,1,0.6186694938733001,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,52,0,0.6651363960960589,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,53,1,0.5217238521233418,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,54,1,0.5318848503571143,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,55,1,0.680362334483796,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,56,0,0.8259725963036469,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,57,0,0.9978446501482592,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,58,0,0.5591133805600407,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,59,1,0.9731225256461852,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,60,1,0.5963166215272234,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,61,1,0.6165976261730444,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,62,1,0.6759378141253318,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,63,1,0.473750664979134,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,64,0,0.6261237983831862,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,65,1,0.6419385477967772,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,66,1,0.3864038961184882,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,67,0,0.3278092257267874,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,68,0,0.03852939864934358,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,69,0,0.6416618136990184,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,70,0,0.4429884935550027,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,71,0,0.33305469743472704,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,72,0,0.6237783126752348,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,73,1,0.1549823627349138,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,74,0,0.11016467151532626,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,75,1,0.5950174413725174,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,76,0,0.19686242600243153,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,77,1,0.8555420706627861,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,78,1,0.49251498168388147,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,79,0,0.39593312332255765,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,80,1,0.5922070324378458,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,81,1,0.38983107623574564,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,82,0,0.23160396526943158,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,83,1,0.9198109703885499,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,84,0,0.6209553316600632,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,85,1,0.9730237607861758,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,86,1,0.7401334314834228,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,87,0,0.09529374950547141,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,88,1,0.4957916164739546,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,89,1,0.6525077741099503,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,90,0,0.5470454730351109,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,91,0,0.739453276454112,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,92,0,0.14382082933789359,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,93,1,0.8626892460782172,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,94,1,0.10780045958046866,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,95,1,0.691147827974014,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,96,1,0.8432580203426296,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,97,0,0.35298879696402474,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,98,1,0.7214679140783052,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Logistic_Regression,99,0,0.48962793300902435,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,1,0,0.47914516075000646,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,2,1,0.46731048365247624,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,3,1,0.6412113302502704,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,4,0,0.525275302853918,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,5,1,0.3373528907985977,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,6,1,0.6965631656975433,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,7,1,0.6048721932795885,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,8,1,0.5793520540572422,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,9,1,0.5821693603177841,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,10,1,0.2270931205329537,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,11,1,0.3461564306474251,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,12,0,0.5514006065550393,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,13,1,0.7272024643461372,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,14,1,0.35369188393732537,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,15,1,0.4718082816024064,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,16,1,0.5128408015468386,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,17,0,0.22857136232981717,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,18,0,0.16286705629837026,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,19,1,0.7311644994802272,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,20,1,0.7051395518487961,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,21,1,0.6898670389240272,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,22,1,0.5279919293196068,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,23,1,0.5509934327430199,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,24,1,0.3859648434654623,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,25,0,0.375075554220052,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,26,1,0.5634983969423097,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,27,1,0.5079171138627939,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,28,1,0.5380129276837867,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,29,1,0.6198614505397327,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,30,1,0.48835050999976753,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,31,1,0.3326622574336586,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,32,1,0.5357694458336768,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,33,0,0.4000634547897708,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,34,0,0.868983465799861,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,35,1,0.6698491796895638,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,36,1,0.7365875482209437,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,37,1,0.46035113051693294,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,38,1,0.532482434335928,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,39,1,0.5959584831620589,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,40,0,0.4758426250200266,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,41,0,0.5184895524612652,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,42,1,0.5336989442550479,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,43,1,0.5245853284341578,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,44,0,0.5952809932826887,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,45,0,0.5957679130981635,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,46,1,0.5408096694991052,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,47,1,0.5034113153281762,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,48,0,0.22603316205999283,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,49,1,0.5820011526908412,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,50,0,0.2455957866834308,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,51,1,0.3480656199782054,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,52,0,0.5607126697938114,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,53,1,0.43594928265178007,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,54,1,0.5988364313616633,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,55,1,0.7295842328673449,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,56,0,0.6420236434542276,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,57,0,0.7779081802052003,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,58,0,0.3796960320895296,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,59,1,0.8523509937498542,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,60,1,0.4351169220907188,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,61,1,0.603892761338255,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,62,1,0.5516672662059904,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,63,1,0.6154738241120746,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,64,0,0.5627482058113448,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,65,1,0.557653014233621,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,66,1,0.42438613775111417,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,67,0,0.45435765462814287,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,68,0,0.3438858846506038,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,69,0,0.6087370661024311,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,70,0,0.4668696907493117,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,71,0,0.38309595361928694,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,72,0,0.6414978479000959,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,73,1,0.36383172784161577,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,74,0,0.27090899578102073,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,75,1,0.6727252049026226,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,76,0,0.25230595752164237,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,77,1,0.7160547408849488,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,78,1,0.5925555398193451,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,79,0,0.5070784993572185,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,80,1,0.439619356011629,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,81,1,0.47117042915155016,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,82,0,0.3907790107920288,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,83,1,0.471623647824984,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,84,0,0.6154368336149473,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,85,1,0.7593226723817369,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,86,1,0.6451459733170208,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,87,0,0.2844220840961573,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,88,1,0.6630938131737002,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,89,1,0.49872607436486516,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,90,0,0.4123793489858275,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,91,0,0.6067084237859447,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,92,0,0.37202119810711193,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,93,1,0.6936184862576428,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,94,1,0.37033759878682443,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,95,1,0.4478981851448508,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,96,1,0.627714910425572,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,97,0,0.32391638151306,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,98,1,0.41543917639066597,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Random_Forest,99,0,0.6657979325011988,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,1,0,0.5304102557852989,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,2,1,0.6208989456261657,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,3,1,0.8391453359306762,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,4,0,0.7434886914948294,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,5,1,0.44131927767365003,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,6,1,0.7150183346911226,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,7,1,0.7545094828315874,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,8,1,0.7773012549655453,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,9,1,0.5260765765187935,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,10,1,0.28079206318146677,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,11,1,0.42297816198279814,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,12,0,0.6076779316684393,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,13,1,0.9358386319998245,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,14,1,0.3801794738797207,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,15,1,0.5069879923595252,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,16,1,0.7115762719067962,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,17,0,0.29917423927331477,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,18,0,0.1787317260704557,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,19,1,0.8064517611407563,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,20,1,0.8391453359306762,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,21,1,0.8548860232341153,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,22,1,0.5948232086781848,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,23,1,0.7296872018368487,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,24,1,0.41389879880235936,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,25,0,0.27792309479527805,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,26,1,0.850709782701333,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,27,1,0.5247086922570203,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,28,1,0.7039178649259631,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,29,1,0.7690105038826776,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,30,1,0.37880517247300294,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,31,1,0.6228861177447376,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,32,1,0.687852599621513,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,33,0,0.2838281507714126,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,34,0,0.9497116635351968,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,35,1,0.818876940099604,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,36,1,0.8958353172897273,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,37,1,0.639977970304717,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,38,1,0.59706834218967,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,39,1,0.7211183674947916,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,40,0,0.31110577873576667,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,41,0,0.6847841684459148,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,42,1,0.7799114465385002,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,43,1,0.5949287977060507,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,44,0,0.8353685130465801,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,45,0,0.7377375279351532,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,46,1,0.6208989456261657,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,47,1,0.6208989456261657,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,48,0,0.3063989231581243,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,49,1,0.7944234943595626,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,50,0,0.33379570616365783,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,51,1,0.4751954787526722,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,52,0,0.6924703047230248,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,53,1,0.4161721962960749,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,54,1,0.8548860232341153,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,55,1,0.8700761388535201,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,56,0,0.5762284861636244,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,57,0,0.8493294014012209,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,58,0,0.5606604284590588,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,59,1,0.9122902091876216,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,60,1,0.5247086922570203,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,61,1,0.8152497160173888,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,62,1,0.7165512679276105,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,63,1,0.7377375279351532,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,64,0,0.7434886914948294,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,65,1,0.5247086922570203,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,66,1,0.6391975244762167,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,67,0,0.5830705472498339,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,68,0,0.29097026524997777,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,69,0,0.6386496867307172,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,70,0,0.42067411105989216,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,71,0,0.6006558008722759,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,72,0,0.7377375279351532,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,73,1,0.4237890293067946,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,74,0,0.184923232944097,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,75,1,0.8512490011319418,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,76,0,0.28079206318146677,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,77,1,0.8958353172897273,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,78,1,0.6868987539341467,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,79,0,0.4498766990804404,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,80,1,0.5545773953476323,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,81,1,0.6988568318373627,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,82,0,0.6208989456261657,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,83,1,0.5715690751686785,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,84,0,0.6987734076979256,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,85,1,0.8730499623682236,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,86,1,0.825965086459673,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,87,0,0.3447708548627989,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,88,1,0.770604868954283,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,89,1,0.5715690751686785,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,90,0,0.8010613439722857,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,91,0,0.8024345638950485,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,92,0,0.35356404102019345,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,93,1,0.8064517611407563,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,94,1,0.17352476698152497,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,95,1,0.4751954787526722,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,96,1,0.6949883608622505,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,97,0,0.39578993494389403,0
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,98,1,0.5164208971073754,1
+"Non-criteria clinical (no symptoms, NIKBUT, osmolarity, staining)",Gradient_Boosting,99,0,0.7202370069595875,1
+Aggregated image statistics (24 features),Dummy_baseline,1,0,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,2,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,3,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,4,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,5,1,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,6,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,7,1,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,8,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,9,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,10,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,11,1,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,12,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,13,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,14,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,15,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,16,1,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,17,0,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,18,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,19,1,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,20,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,21,1,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,22,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,23,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,24,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,25,0,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,26,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,27,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,28,1,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,29,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,30,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,31,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,32,1,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,33,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,34,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,35,1,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,36,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,37,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,38,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,39,1,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,40,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,41,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,42,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,43,1,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,44,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,45,0,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,46,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,47,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,48,0,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,49,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,50,0,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,51,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,52,0,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,53,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,54,1,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,55,1,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,56,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,57,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,58,0,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,59,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,60,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,61,1,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,62,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,63,1,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,64,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,65,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,66,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,67,0,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,68,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,69,0,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,70,0,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,71,0,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,72,0,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,73,1,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,74,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,75,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,76,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,77,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,78,1,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,79,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,80,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,81,1,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,82,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,83,1,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,84,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,85,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,86,1,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,87,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,88,1,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,89,1,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,90,0,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,91,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,92,0,0.6455696202531646,1
+Aggregated image statistics (24 features),Dummy_baseline,93,1,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,94,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,95,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,96,1,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,97,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Dummy_baseline,98,1,0.6375,1
+Aggregated image statistics (24 features),Dummy_baseline,99,0,0.6329113924050633,1
+Aggregated image statistics (24 features),Logistic_Regression,1,0,0.07807555050620898,0
+Aggregated image statistics (24 features),Logistic_Regression,2,1,0.7683412106426004,1
+Aggregated image statistics (24 features),Logistic_Regression,3,1,0.6086015203423757,1
+Aggregated image statistics (24 features),Logistic_Regression,4,0,0.6246088102184599,1
+Aggregated image statistics (24 features),Logistic_Regression,5,1,0.9156483151792764,1
+Aggregated image statistics (24 features),Logistic_Regression,6,1,0.5905726217251421,1
+Aggregated image statistics (24 features),Logistic_Regression,7,1,0.7197797124044633,1
+Aggregated image statistics (24 features),Logistic_Regression,8,1,0.38980385074465057,0
+Aggregated image statistics (24 features),Logistic_Regression,9,1,0.9194290784312014,1
+Aggregated image statistics (24 features),Logistic_Regression,10,1,0.28441983570260304,0
+Aggregated image statistics (24 features),Logistic_Regression,11,1,0.5678420818607328,1
+Aggregated image statistics (24 features),Logistic_Regression,12,0,0.9062748948948824,1
+Aggregated image statistics (24 features),Logistic_Regression,13,1,0.7549030164762786,1
+Aggregated image statistics (24 features),Logistic_Regression,14,1,0.8489523715367367,1
+Aggregated image statistics (24 features),Logistic_Regression,15,1,0.5594186753152616,1
+Aggregated image statistics (24 features),Logistic_Regression,16,1,0.9967966158443865,1
+Aggregated image statistics (24 features),Logistic_Regression,17,0,0.2428618694674025,0
+Aggregated image statistics (24 features),Logistic_Regression,18,0,0.5331791289395043,1
+Aggregated image statistics (24 features),Logistic_Regression,19,1,0.6190159742377302,1
+Aggregated image statistics (24 features),Logistic_Regression,20,1,0.6427255179204316,1
+Aggregated image statistics (24 features),Logistic_Regression,21,1,0.7025362950512989,1
+Aggregated image statistics (24 features),Logistic_Regression,22,1,0.4451645361431849,0
+Aggregated image statistics (24 features),Logistic_Regression,23,1,0.5460072718443272,1
+Aggregated image statistics (24 features),Logistic_Regression,24,1,0.36099446549138114,0
+Aggregated image statistics (24 features),Logistic_Regression,25,0,0.8863952595453944,1
+Aggregated image statistics (24 features),Logistic_Regression,26,1,0.7175056257397305,1
+Aggregated image statistics (24 features),Logistic_Regression,27,1,0.4262694454959931,0
+Aggregated image statistics (24 features),Logistic_Regression,28,1,0.3210305824003911,0
+Aggregated image statistics (24 features),Logistic_Regression,29,1,0.5631938845776671,1
+Aggregated image statistics (24 features),Logistic_Regression,30,1,0.9028866928296373,1
+Aggregated image statistics (24 features),Logistic_Regression,31,1,0.27974372547368637,0
+Aggregated image statistics (24 features),Logistic_Regression,32,1,0.4952139138069276,0
+Aggregated image statistics (24 features),Logistic_Regression,33,0,0.4028810353362258,0
+Aggregated image statistics (24 features),Logistic_Regression,34,0,0.7258617626518157,1
+Aggregated image statistics (24 features),Logistic_Regression,35,1,0.27057105143874277,0
+Aggregated image statistics (24 features),Logistic_Regression,36,1,0.5729106431267664,1
+Aggregated image statistics (24 features),Logistic_Regression,37,1,0.3527542912087845,0
+Aggregated image statistics (24 features),Logistic_Regression,38,1,0.3766744079270389,0
+Aggregated image statistics (24 features),Logistic_Regression,39,1,0.5613622800343794,1
+Aggregated image statistics (24 features),Logistic_Regression,40,0,0.5322370299218283,1
+Aggregated image statistics (24 features),Logistic_Regression,41,0,0.4107590766415697,0
+Aggregated image statistics (24 features),Logistic_Regression,42,1,0.6800731684965424,1
+Aggregated image statistics (24 features),Logistic_Regression,43,1,0.6126026996391678,1
+Aggregated image statistics (24 features),Logistic_Regression,44,0,0.4973923343844689,0
+Aggregated image statistics (24 features),Logistic_Regression,45,0,0.5675790213650859,1
+Aggregated image statistics (24 features),Logistic_Regression,46,1,0.7645736586551783,1
+Aggregated image statistics (24 features),Logistic_Regression,47,1,0.7645736586551783,1
+Aggregated image statistics (24 features),Logistic_Regression,48,0,0.7489268375159643,1
+Aggregated image statistics (24 features),Logistic_Regression,49,1,0.7940112991557473,1
+Aggregated image statistics (24 features),Logistic_Regression,50,0,0.40000419977664725,0
+Aggregated image statistics (24 features),Logistic_Regression,51,1,0.27575536759939373,0
+Aggregated image statistics (24 features),Logistic_Regression,52,0,0.1707983641136909,0
+Aggregated image statistics (24 features),Logistic_Regression,53,1,0.25566185684546344,0
+Aggregated image statistics (24 features),Logistic_Regression,54,1,0.8042221365435991,1
+Aggregated image statistics (24 features),Logistic_Regression,55,1,0.5341929495743365,1
+Aggregated image statistics (24 features),Logistic_Regression,56,0,0.2756524007063121,0
+Aggregated image statistics (24 features),Logistic_Regression,57,0,0.810066634846368,1
+Aggregated image statistics (24 features),Logistic_Regression,58,0,0.28374657727017677,0
+Aggregated image statistics (24 features),Logistic_Regression,59,1,0.32619604136584723,0
+Aggregated image statistics (24 features),Logistic_Regression,60,1,0.5008047257895042,1
+Aggregated image statistics (24 features),Logistic_Regression,61,1,0.24261010933399432,0
+Aggregated image statistics (24 features),Logistic_Regression,62,1,0.7886486293713738,1
+Aggregated image statistics (24 features),Logistic_Regression,63,1,0.8630231081879866,1
+Aggregated image statistics (24 features),Logistic_Regression,64,0,0.494198618689593,0
+Aggregated image statistics (24 features),Logistic_Regression,65,1,0.7918886302655075,1
+Aggregated image statistics (24 features),Logistic_Regression,66,1,0.6936550886251545,1
+Aggregated image statistics (24 features),Logistic_Regression,67,0,0.28936638027389694,0
+Aggregated image statistics (24 features),Logistic_Regression,68,0,0.16961384151962766,0
+Aggregated image statistics (24 features),Logistic_Regression,69,0,0.7492757271114655,1
+Aggregated image statistics (24 features),Logistic_Regression,70,0,0.07985481489933904,0
+Aggregated image statistics (24 features),Logistic_Regression,71,0,0.10680373267813303,0
+Aggregated image statistics (24 features),Logistic_Regression,72,0,0.39062679104585507,0
+Aggregated image statistics (24 features),Logistic_Regression,73,1,0.4289416381478593,0
+Aggregated image statistics (24 features),Logistic_Regression,74,0,0.3392993876431505,0
+Aggregated image statistics (24 features),Logistic_Regression,75,1,0.4566212516193806,0
+Aggregated image statistics (24 features),Logistic_Regression,76,0,0.18992001849239734,0
+Aggregated image statistics (24 features),Logistic_Regression,77,1,0.8328827327319833,1
+Aggregated image statistics (24 features),Logistic_Regression,78,1,0.6247558587209251,1
+Aggregated image statistics (24 features),Logistic_Regression,79,0,0.4532556314221299,0
+Aggregated image statistics (24 features),Logistic_Regression,80,1,0.7099496749875208,1
+Aggregated image statistics (24 features),Logistic_Regression,81,1,0.7057528062465244,1
+Aggregated image statistics (24 features),Logistic_Regression,82,0,0.6254401729347656,1
+Aggregated image statistics (24 features),Logistic_Regression,83,1,0.45686429195282524,0
+Aggregated image statistics (24 features),Logistic_Regression,84,0,0.5940456538091856,1
+Aggregated image statistics (24 features),Logistic_Regression,85,1,0.09562295200044531,0
+Aggregated image statistics (24 features),Logistic_Regression,86,1,0.701755826307423,1
+Aggregated image statistics (24 features),Logistic_Regression,87,0,0.8363443027783956,1
+Aggregated image statistics (24 features),Logistic_Regression,88,1,0.06923727580353473,0
+Aggregated image statistics (24 features),Logistic_Regression,89,1,0.14092697105308613,0
+Aggregated image statistics (24 features),Logistic_Regression,90,0,0.7676666756776857,1
+Aggregated image statistics (24 features),Logistic_Regression,91,0,0.7947627341443453,1
+Aggregated image statistics (24 features),Logistic_Regression,92,0,0.4364282506617086,0
+Aggregated image statistics (24 features),Logistic_Regression,93,1,0.20361890515838196,0
+Aggregated image statistics (24 features),Logistic_Regression,94,1,0.3256049487231727,0
+Aggregated image statistics (24 features),Logistic_Regression,95,1,0.8228044755858774,1
+Aggregated image statistics (24 features),Logistic_Regression,96,1,0.09271693969625394,0
+Aggregated image statistics (24 features),Logistic_Regression,97,0,0.24493434277891468,0
+Aggregated image statistics (24 features),Logistic_Regression,98,1,0.6662242280079508,1
+Aggregated image statistics (24 features),Logistic_Regression,99,0,0.8889468565691501,1
+Aggregated image statistics (24 features),Random_Forest,1,0,0.25615038227435877,0
+Aggregated image statistics (24 features),Random_Forest,2,1,0.6690138766113769,1
+Aggregated image statistics (24 features),Random_Forest,3,1,0.4803039085201716,0
+Aggregated image statistics (24 features),Random_Forest,4,0,0.480428656391523,0
+Aggregated image statistics (24 features),Random_Forest,5,1,0.6815270484269612,1
+Aggregated image statistics (24 features),Random_Forest,6,1,0.7186854231662725,1
+Aggregated image statistics (24 features),Random_Forest,7,1,0.548845805511652,1
+Aggregated image statistics (24 features),Random_Forest,8,1,0.3833580626805833,0
+Aggregated image statistics (24 features),Random_Forest,9,1,0.6248624142307628,1
+Aggregated image statistics (24 features),Random_Forest,10,1,0.3889297028112697,0
+Aggregated image statistics (24 features),Random_Forest,11,1,0.4190720538030867,0
+Aggregated image statistics (24 features),Random_Forest,12,0,0.6603706959135335,1
+Aggregated image statistics (24 features),Random_Forest,13,1,0.7499853912703829,1
+Aggregated image statistics (24 features),Random_Forest,14,1,0.6182954188766749,1
+Aggregated image statistics (24 features),Random_Forest,15,1,0.2527581886558829,0
+Aggregated image statistics (24 features),Random_Forest,16,1,0.6651634040218213,1
+Aggregated image statistics (24 features),Random_Forest,17,0,0.6097940768321723,1
+Aggregated image statistics (24 features),Random_Forest,18,0,0.37957686401148744,0
+Aggregated image statistics (24 features),Random_Forest,19,1,0.5941522798881943,1
+Aggregated image statistics (24 features),Random_Forest,20,1,0.5793510724526638,1
+Aggregated image statistics (24 features),Random_Forest,21,1,0.43929423430599607,0
+Aggregated image statistics (24 features),Random_Forest,22,1,0.6016230072870382,1
+Aggregated image statistics (24 features),Random_Forest,23,1,0.5543351856398575,1
+Aggregated image statistics (24 features),Random_Forest,24,1,0.573565210730419,1
+Aggregated image statistics (24 features),Random_Forest,25,0,0.6121878030484085,1
+Aggregated image statistics (24 features),Random_Forest,26,1,0.5859505971597296,1
+Aggregated image statistics (24 features),Random_Forest,27,1,0.3577873401386636,0
+Aggregated image statistics (24 features),Random_Forest,28,1,0.38987897038235036,0
+Aggregated image statistics (24 features),Random_Forest,29,1,0.5137543327804287,1
+Aggregated image statistics (24 features),Random_Forest,30,1,0.5061467692791122,1
+Aggregated image statistics (24 features),Random_Forest,31,1,0.3446648485745372,0
+Aggregated image statistics (24 features),Random_Forest,32,1,0.6054148919712178,1
+Aggregated image statistics (24 features),Random_Forest,33,0,0.5027946542210657,1
+Aggregated image statistics (24 features),Random_Forest,34,0,0.627954680994652,1
+Aggregated image statistics (24 features),Random_Forest,35,1,0.4240561207634513,0
+Aggregated image statistics (24 features),Random_Forest,36,1,0.3745784109120159,0
+Aggregated image statistics (24 features),Random_Forest,37,1,0.6683124626345285,1
+Aggregated image statistics (24 features),Random_Forest,38,1,0.553298020457404,1
+Aggregated image statistics (24 features),Random_Forest,39,1,0.5641410758508548,1
+Aggregated image statistics (24 features),Random_Forest,40,0,0.6639578075210869,1
+Aggregated image statistics (24 features),Random_Forest,41,0,0.5553244422158229,1
+Aggregated image statistics (24 features),Random_Forest,42,1,0.5345282094954492,1
+Aggregated image statistics (24 features),Random_Forest,43,1,0.5227212485868638,1
+Aggregated image statistics (24 features),Random_Forest,44,0,0.5136218820926761,1
+Aggregated image statistics (24 features),Random_Forest,45,0,0.550033215649041,1
+Aggregated image statistics (24 features),Random_Forest,46,1,0.4750920019049187,0
+Aggregated image statistics (24 features),Random_Forest,47,1,0.4750920019049187,0
+Aggregated image statistics (24 features),Random_Forest,48,0,0.5360323316192112,1
+Aggregated image statistics (24 features),Random_Forest,49,1,0.6406980694280827,1
+Aggregated image statistics (24 features),Random_Forest,50,0,0.49166541681103665,0
+Aggregated image statistics (24 features),Random_Forest,51,1,0.6050289045608563,1
+Aggregated image statistics (24 features),Random_Forest,52,0,0.4341519407275637,0
+Aggregated image statistics (24 features),Random_Forest,53,1,0.48084780532842575,0
+Aggregated image statistics (24 features),Random_Forest,54,1,0.498384736442938,0
+Aggregated image statistics (24 features),Random_Forest,55,1,0.6378644791369124,1
+Aggregated image statistics (24 features),Random_Forest,56,0,0.5151623921665466,1
+Aggregated image statistics (24 features),Random_Forest,57,0,0.5944968281252602,1
+Aggregated image statistics (24 features),Random_Forest,58,0,0.49347648452888715,0
+Aggregated image statistics (24 features),Random_Forest,59,1,0.3342971079608056,0
+Aggregated image statistics (24 features),Random_Forest,60,1,0.5672862085139849,1
+Aggregated image statistics (24 features),Random_Forest,61,1,0.41884643458594845,0
+Aggregated image statistics (24 features),Random_Forest,62,1,0.6477886254445496,1
+Aggregated image statistics (24 features),Random_Forest,63,1,0.6203865092290997,1
+Aggregated image statistics (24 features),Random_Forest,64,0,0.6082748197919948,1
+Aggregated image statistics (24 features),Random_Forest,65,1,0.6302029564473532,1
+Aggregated image statistics (24 features),Random_Forest,66,1,0.5910305323800149,1
+Aggregated image statistics (24 features),Random_Forest,67,0,0.5307173216893935,1
+Aggregated image statistics (24 features),Random_Forest,68,0,0.46467610538463183,0
+Aggregated image statistics (24 features),Random_Forest,69,0,0.44199908105736685,0
+Aggregated image statistics (24 features),Random_Forest,70,0,0.2667774945931098,0
+Aggregated image statistics (24 features),Random_Forest,71,0,0.4611037983238337,0
+Aggregated image statistics (24 features),Random_Forest,72,0,0.44508450010998774,0
+Aggregated image statistics (24 features),Random_Forest,73,1,0.44909333698459347,0
+Aggregated image statistics (24 features),Random_Forest,74,0,0.3955894771316946,0
+Aggregated image statistics (24 features),Random_Forest,75,1,0.42589338622138473,0
+Aggregated image statistics (24 features),Random_Forest,76,0,0.4604977860162978,0
+Aggregated image statistics (24 features),Random_Forest,77,1,0.4290283513078818,0
+Aggregated image statistics (24 features),Random_Forest,78,1,0.5880355353113372,1
+Aggregated image statistics (24 features),Random_Forest,79,0,0.4726292836614451,0
+Aggregated image statistics (24 features),Random_Forest,80,1,0.5997864354439446,1
+Aggregated image statistics (24 features),Random_Forest,81,1,0.6578779439792773,1
+Aggregated image statistics (24 features),Random_Forest,82,0,0.6289623548204305,1
+Aggregated image statistics (24 features),Random_Forest,83,1,0.5178112555695243,1
+Aggregated image statistics (24 features),Random_Forest,84,0,0.5637079679285637,1
+Aggregated image statistics (24 features),Random_Forest,85,1,0.30310247002178003,0
+Aggregated image statistics (24 features),Random_Forest,86,1,0.6791590833366019,1
+Aggregated image statistics (24 features),Random_Forest,87,0,0.5864997955452009,1
+Aggregated image statistics (24 features),Random_Forest,88,1,0.3963396278873374,0
+Aggregated image statistics (24 features),Random_Forest,89,1,0.4395969365157973,0
+Aggregated image statistics (24 features),Random_Forest,90,0,0.5213181630689915,1
+Aggregated image statistics (24 features),Random_Forest,91,0,0.6539044029504837,1
+Aggregated image statistics (24 features),Random_Forest,92,0,0.5984948495717414,1
+Aggregated image statistics (24 features),Random_Forest,93,1,0.4496967684466107,0
+Aggregated image statistics (24 features),Random_Forest,94,1,0.5124872409500076,1
+Aggregated image statistics (24 features),Random_Forest,95,1,0.5411570880992819,1
+Aggregated image statistics (24 features),Random_Forest,96,1,0.6054267543482548,1
+Aggregated image statistics (24 features),Random_Forest,97,0,0.3616193114462661,0
+Aggregated image statistics (24 features),Random_Forest,98,1,0.3556018031152081,0
+Aggregated image statistics (24 features),Random_Forest,99,0,0.7592239141046802,1
+Aggregated image statistics (24 features),Gradient_Boosting,1,0,0.19053324895566595,0
+Aggregated image statistics (24 features),Gradient_Boosting,2,1,0.7625164744402967,1
+Aggregated image statistics (24 features),Gradient_Boosting,3,1,0.6673113787457625,1
+Aggregated image statistics (24 features),Gradient_Boosting,4,0,0.24135063798909007,0
+Aggregated image statistics (24 features),Gradient_Boosting,5,1,0.780268860473568,1
+Aggregated image statistics (24 features),Gradient_Boosting,6,1,0.8532250453899142,1
+Aggregated image statistics (24 features),Gradient_Boosting,7,1,0.6588061002537584,1
+Aggregated image statistics (24 features),Gradient_Boosting,8,1,0.45516688374116593,0
+Aggregated image statistics (24 features),Gradient_Boosting,9,1,0.7421410251088901,1
+Aggregated image statistics (24 features),Gradient_Boosting,10,1,0.47367460173486325,0
+Aggregated image statistics (24 features),Gradient_Boosting,11,1,0.6065975914120884,1
+Aggregated image statistics (24 features),Gradient_Boosting,12,0,0.9104038006740924,1
+Aggregated image statistics (24 features),Gradient_Boosting,13,1,0.8507182722427618,1
+Aggregated image statistics (24 features),Gradient_Boosting,14,1,0.7461307497983565,1
+Aggregated image statistics (24 features),Gradient_Boosting,15,1,0.3057008996118865,0
+Aggregated image statistics (24 features),Gradient_Boosting,16,1,0.8431761248628468,1
+Aggregated image statistics (24 features),Gradient_Boosting,17,0,0.7187631466501595,1
+Aggregated image statistics (24 features),Gradient_Boosting,18,0,0.42916541891952137,0
+Aggregated image statistics (24 features),Gradient_Boosting,19,1,0.742146617927456,1
+Aggregated image statistics (24 features),Gradient_Boosting,20,1,0.7958168974272503,1
+Aggregated image statistics (24 features),Gradient_Boosting,21,1,0.44689009038218314,0
+Aggregated image statistics (24 features),Gradient_Boosting,22,1,0.7520335789559444,1
+Aggregated image statistics (24 features),Gradient_Boosting,23,1,0.6692772896074362,1
+Aggregated image statistics (24 features),Gradient_Boosting,24,1,0.6050043727243319,1
+Aggregated image statistics (24 features),Gradient_Boosting,25,0,0.7570989048289175,1
+Aggregated image statistics (24 features),Gradient_Boosting,26,1,0.7730596128846362,1
+Aggregated image statistics (24 features),Gradient_Boosting,27,1,0.5456788097380272,1
+Aggregated image statistics (24 features),Gradient_Boosting,28,1,0.5135379713416194,1
+Aggregated image statistics (24 features),Gradient_Boosting,29,1,0.778908384969044,1
+Aggregated image statistics (24 features),Gradient_Boosting,30,1,0.6970785954387914,1
+Aggregated image statistics (24 features),Gradient_Boosting,31,1,0.401658059826773,0
+Aggregated image statistics (24 features),Gradient_Boosting,32,1,0.7191024333239926,1
+Aggregated image statistics (24 features),Gradient_Boosting,33,0,0.558530653767934,1
+Aggregated image statistics (24 features),Gradient_Boosting,34,0,0.8005946176036798,1
+Aggregated image statistics (24 features),Gradient_Boosting,35,1,0.5450871491209667,1
+Aggregated image statistics (24 features),Gradient_Boosting,36,1,0.5520327011249555,1
+Aggregated image statistics (24 features),Gradient_Boosting,37,1,0.738960052473262,1
+Aggregated image statistics (24 features),Gradient_Boosting,38,1,0.6376399383251339,1
+Aggregated image statistics (24 features),Gradient_Boosting,39,1,0.4232040460476358,0
+Aggregated image statistics (24 features),Gradient_Boosting,40,0,0.8377106564160374,1
+Aggregated image statistics (24 features),Gradient_Boosting,41,0,0.8508744548846423,1
+Aggregated image statistics (24 features),Gradient_Boosting,42,1,0.7195271491704393,1
+Aggregated image statistics (24 features),Gradient_Boosting,43,1,0.7314085321807107,1
+Aggregated image statistics (24 features),Gradient_Boosting,44,0,0.7266174399163853,1
+Aggregated image statistics (24 features),Gradient_Boosting,45,0,0.6109633877692409,1
+Aggregated image statistics (24 features),Gradient_Boosting,46,1,0.5709819097870377,1
+Aggregated image statistics (24 features),Gradient_Boosting,47,1,0.5709819097870377,1
+Aggregated image statistics (24 features),Gradient_Boosting,48,0,0.6750688646578221,1
+Aggregated image statistics (24 features),Gradient_Boosting,49,1,0.8468120283310956,1
+Aggregated image statistics (24 features),Gradient_Boosting,50,0,0.7314085321807107,1
+Aggregated image statistics (24 features),Gradient_Boosting,51,1,0.8015426427437258,1
+Aggregated image statistics (24 features),Gradient_Boosting,52,0,0.387862464701239,0
+Aggregated image statistics (24 features),Gradient_Boosting,53,1,0.6086608127163743,1
+Aggregated image statistics (24 features),Gradient_Boosting,54,1,0.7060305255004805,1
+Aggregated image statistics (24 features),Gradient_Boosting,55,1,0.7487017134840446,1
+Aggregated image statistics (24 features),Gradient_Boosting,56,0,0.6086608127163743,1
+Aggregated image statistics (24 features),Gradient_Boosting,57,0,0.7459491665895265,1
+Aggregated image statistics (24 features),Gradient_Boosting,58,0,0.1518181899480453,0
+Aggregated image statistics (24 features),Gradient_Boosting,59,1,0.591458694610937,1
+Aggregated image statistics (24 features),Gradient_Boosting,60,1,0.6850766291230534,1
+Aggregated image statistics (24 features),Gradient_Boosting,61,1,0.646543641675951,1
+Aggregated image statistics (24 features),Gradient_Boosting,62,1,0.7901558418149297,1
+Aggregated image statistics (24 features),Gradient_Boosting,63,1,0.7480285197274047,1
+Aggregated image statistics (24 features),Gradient_Boosting,64,0,0.6691098398081468,1
+Aggregated image statistics (24 features),Gradient_Boosting,65,1,0.8676733815337446,1
+Aggregated image statistics (24 features),Gradient_Boosting,66,1,0.8034724986619359,1
+Aggregated image statistics (24 features),Gradient_Boosting,67,0,0.45184360898734344,0
+Aggregated image statistics (24 features),Gradient_Boosting,68,0,0.3888548588705722,0
+Aggregated image statistics (24 features),Gradient_Boosting,69,0,0.6352267081912316,1
+Aggregated image statistics (24 features),Gradient_Boosting,70,0,0.3717440793575121,0
+Aggregated image statistics (24 features),Gradient_Boosting,71,0,0.6183935363171039,1
+Aggregated image statistics (24 features),Gradient_Boosting,72,0,0.4047814401952091,0
+Aggregated image statistics (24 features),Gradient_Boosting,73,1,0.605573175050748,1
+Aggregated image statistics (24 features),Gradient_Boosting,74,0,0.32463802503213895,0
+Aggregated image statistics (24 features),Gradient_Boosting,75,1,0.4117703349767683,0
+Aggregated image statistics (24 features),Gradient_Boosting,76,0,0.533578145256246,1
+Aggregated image statistics (24 features),Gradient_Boosting,77,1,0.533578145256246,1
+Aggregated image statistics (24 features),Gradient_Boosting,78,1,0.7232513130349919,1
+Aggregated image statistics (24 features),Gradient_Boosting,79,0,0.5255393257703681,1
+Aggregated image statistics (24 features),Gradient_Boosting,80,1,0.7431549545440495,1
+Aggregated image statistics (24 features),Gradient_Boosting,81,1,0.7592423572773692,1
+Aggregated image statistics (24 features),Gradient_Boosting,82,0,0.8015426427437258,1
+Aggregated image statistics (24 features),Gradient_Boosting,83,1,0.6445786364520806,1
+Aggregated image statistics (24 features),Gradient_Boosting,84,0,0.6705416612442132,1
+Aggregated image statistics (24 features),Gradient_Boosting,85,1,0.18755116704162064,0
+Aggregated image statistics (24 features),Gradient_Boosting,86,1,0.7947700049266624,1
+Aggregated image statistics (24 features),Gradient_Boosting,87,0,0.8148671348416495,1
+Aggregated image statistics (24 features),Gradient_Boosting,88,1,0.29532707187715795,0
+Aggregated image statistics (24 features),Gradient_Boosting,89,1,0.41353039650004497,0
+Aggregated image statistics (24 features),Gradient_Boosting,90,0,0.6919669982995972,1
+Aggregated image statistics (24 features),Gradient_Boosting,91,0,0.7591141380582415,1
+Aggregated image statistics (24 features),Gradient_Boosting,92,0,0.6910516621247841,1
+Aggregated image statistics (24 features),Gradient_Boosting,93,1,0.5685681086535095,1
+Aggregated image statistics (24 features),Gradient_Boosting,94,1,0.7415265213981411,1
+Aggregated image statistics (24 features),Gradient_Boosting,95,1,0.8346999390921805,1
+Aggregated image statistics (24 features),Gradient_Boosting,96,1,0.5606780757895252,1
+Aggregated image statistics (24 features),Gradient_Boosting,97,0,0.6618294228632146,1
+Aggregated image statistics (24 features),Gradient_Boosting,98,1,0.44073764197421833,0
+Aggregated image statistics (24 features),Gradient_Boosting,99,0,0.8507182722427618,1

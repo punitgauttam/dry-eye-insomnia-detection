@@ -1,0 +1,20 @@
+{
+  "participants": 99,
+  "accuracy": 0.5757575757575758,
+  "balanced_accuracy": 0.5119047619047619,
+  "precision": 0.6438356164383562,
+  "sensitivity_recall": 0.746031746031746,
+  "specificity": 0.2777777777777778,
+  "f1": 0.6911764705882353,
+  "roc_auc": 0.5833333333333334,
+  "average_precision": 0.6928925725209074,
+  "true_negative": 10,
+  "false_positive": 26,
+  "false_negative": 16,
+  "true_positive": 47,
+  "validation": "StratifiedGroupKFold (k=5, seed=42) grouped by participant; image probabilities averaged per participant",
+  "epoch_selection": "fixed: model after epoch 8 (evaluation fold not used for selection)",
+  "epochs": 8,
+  "device": "cpu",
+  "torch_version": "2.14.1+cpu"
+}

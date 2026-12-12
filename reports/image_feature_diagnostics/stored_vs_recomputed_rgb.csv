@@ -1,0 +1,4 @@
+channel,stored_column,compared_images,mean_absolute_difference,maximum_absolute_difference,matches_within_0_01
+red,mean_red,396,3.4091696917782583e-15,2.842170943040401e-14,396
+green,mean_green,396,2.8170507453115083e-15,2.842170943040401e-14,396
+blue,mean_blue,396,2.90676573720041e-15,2.842170943040401e-14,396

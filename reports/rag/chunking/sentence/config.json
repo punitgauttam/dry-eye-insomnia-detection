@@ -1,0 +1,17 @@
+{
+  "strategy": "sentence",
+  "unit": "characters",
+  "chunk_size": 1000,
+  "overlap": 0,
+  "overlap_note": "Only fixed-size chunking uses character overlap; structural and sentence chunkers split on boundaries without overlap.",
+  "chunk_count": 51,
+  "duplicate_chunks_removed": 0,
+  "mean_adjacent_overlap_chars": 0,
+  "max_adjacent_overlap_chars": 0,
+  "mean": 313.03921568627453,
+  "median": 193,
+  "min": 7,
+  "max": 994,
+  "empty_chunks": 0,
+  "metadata_completeness": 1.0
+}

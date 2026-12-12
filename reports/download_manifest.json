@@ -1,0 +1,32 @@
+{
+  "dataset_title": "Dry eye disease diagnosis based on criteria recommended in Dry Eye Workshop II report",
+  "doi": "10.18150/TT8JVD",
+  "landing_page": "https://repod.icm.edu.pl/dataset.xhtml?persistentId=doi:10.18150/TT8JVD",
+  "license": "CC BY 4.0 (RepOD landing page); the deposited Readme.txt states CC0 1.0",
+  "downloaded_at_local": "2026-12-12 12:14:17",
+  "files": {
+    "Results.tab": {
+      "path": "data\\raw\\Results.tab",
+      "status": "already_present"
+    },
+    "Readme.txt": {
+      "path": "data\\raw\\Readme.txt",
+      "status": "already_present"
+    },
+    "Ocular_Redness.zip": {
+      "path": "data\\raw\\Ocular_Redness.zip",
+      "status": "already_present",
+      "extracted_files": 99
+    },
+    "Tear_Meniscus_Height.zip": {
+      "path": "data\\raw\\Tear_Meniscus_Height.zip",
+      "status": "already_present",
+      "extracted_files": 99
+    },
+    "Meibography.zip": {
+      "path": "data\\raw\\Meibography.zip",
+      "status": "already_present",
+      "extracted_files": 198
+    }
+  }
+}

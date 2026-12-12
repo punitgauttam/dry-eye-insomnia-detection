@@ -1,0 +1,5 @@
+slot,valid_rows,red_equals_green_fraction,red_equals_blue_fraction,green_equals_blue_fraction
+Meibography__LOWER,99,1.0,1.0,1.0
+Meibography__UPPER,99,0.98989898989899,0.98989898989899,0.98989898989899
+Ocular_Redness__ALL,99,0.0,0.0,0.0
+Tear_Meniscus_Height__ALL,99,1.0,1.0,1.0
