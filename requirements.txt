@@ -1,0 +1,8 @@
+# Core pipeline + Streamlit app (versions verified with Python 3.11.9 on Windows 11)
+numpy==2.4.6
+pandas==3.0.6
+scipy==1.17.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pillow==12.3.0
+streamlit==1.65.0

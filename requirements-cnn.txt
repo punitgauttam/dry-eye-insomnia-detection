@@ -1,0 +1,5 @@
+# Optional: ResNet-18 experiment (scripts/train_image_cnn.py) and CNN inference in the app.
+# CPU wheels work; for CUDA builds follow https://pytorch.org/get-started/locally/
+-r requirements.txt
+torch==2.14.1
+torchvision==0.29.1
