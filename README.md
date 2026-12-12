@@ -103,10 +103,15 @@ cd dry-eye-insomnia-detection
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
-python scripts/fetch_dataset.py --include-images     # downloads the public dataset into data/raw/
-python -m unittest discover -s tests -v
+python scripts/fetch_dataset.py --include-images     # public dataset into data/raw/ (MD5-checked, retries)
+python scripts/eda.py --input data/raw/Results.tab   # parsed clinical table used by the app and tests
+python scripts/fetch_rag_documents.py                # NEI / MedlinePlus pages for the evidence chat
+python scripts/ingest_rag_documents.py
+python -m unittest discover -s tests -v              # 13 tests
 streamlit run app.py                                 # http://localhost:8501
 ```
+
+These commands were run from a fresh clone on Windows 11 with Python 3.11.9, and all 13 tests passed.
 
 Full pipeline:
 
